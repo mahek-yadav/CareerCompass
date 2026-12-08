@@ -195,6 +195,8 @@ class CareerCompassLLMClient:
                 )
 
         if self.mode == "LIVE":
+            if self._client is None:
+                raise RuntimeError("Gemini client is not initialized.")
             from google.genai import types
 
             for retry_idx in range(MAX_RATE_LIMIT_RETRIES + 1):

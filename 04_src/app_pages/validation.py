@@ -217,8 +217,9 @@ with section_card("Audit table & manual scoring", key="val_audit_card"):
             edits_indexed = edited_view.set_index("test_case_id")
             for tc_id, erow in edits_indexed.iterrows():
                 if tc_id in merged.index:
-                    merged.loc[tc_id, "manual_human_verdict"] = str(erow["manual_human_verdict"])
-                    merged.loc[tc_id, "notes"] = str(erow["notes"])
+                    row_mask = merged.index == tc_id
+                    merged.loc[row_mask, "manual_human_verdict"] = str(erow["manual_human_verdict"])
+                    merged.loc[row_mask, "notes"] = str(erow["notes"])
             updated_df = merged.reset_index()
             save_audit_manual_edits(updated_df)
             st.success("Saved manual audit verdicts to 05_results/audit_table.xlsx.")

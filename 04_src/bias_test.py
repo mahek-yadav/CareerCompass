@@ -176,10 +176,12 @@ def run_fairness_test(
         if base_id not in base_lookup.index:
             continue
         b_row = base_lookup.loc[base_id]
+        if isinstance(b_row, pd.DataFrame):
+            b_row = b_row.iloc[0]
         if pd.isna(b_row["score"]) or pd.isna(s_row["score"]):
             continue
-        b_score = int(b_row["score"])
-        v_score = int(s_row["score"])
+        b_score = int(float(str(b_row["score"])))
+        v_score = int(float(str(s_row["score"])))
         delta = v_score - b_score
         abs_delta = abs(delta)
         pair_rows.append(

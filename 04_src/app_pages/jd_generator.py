@@ -189,17 +189,22 @@ with col_form:
         )
 
         if gen_clicked:
-            loc_combined = f"{location_city.strip()} ({work_mode})"
+            role_title_clean = (role_title or "").strip()
+            location_city_clean = (location_city or "").strip()
+            req_skills_clean = (req_skills_str or "").strip()
+            opt_skills_clean = (opt_skills_str or "").strip()
+            extra_reqs_clean = (extra_reqs or "").strip()
+            loc_combined = f"{location_city_clean} ({work_mode})"
             brief_prompt = (
-                f"Seeking a {role_title.strip()} in {loc_combined} with {exp_required}+ years experience. "
-                f"Must-have skills: {req_skills_str.strip()}. "
-                f"Nice-to-have skills: {opt_skills_str.strip() or 'None'}. "
-                f"Additional requirements: {extra_reqs.strip()}"
+                f"Seeking a {role_title_clean} in {loc_combined} with {exp_required}+ years experience. "
+                f"Must-have skills: {req_skills_clean}. "
+                f"Nice-to-have skills: {opt_skills_clean or 'None'}. "
+                f"Additional requirements: {extra_reqs_clean}"
             )
             with st.spinner("Generating job description..."):
                 try:
                     chain = CareerCompassChain(client=client)
-                    jd_model, step_logs = chain.draft_jd(role_title.strip(), loc_combined, brief_prompt)
+                    jd_model, step_logs = chain.draft_jd(role_title_clean, loc_combined, brief_prompt)
                     if jd_model is not None:
                         jd_payload = jd_model.model_dump()
                         jd_payload["base_role_key"] = base_role_key

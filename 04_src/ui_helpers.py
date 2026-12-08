@@ -266,7 +266,7 @@ def load_bias_test_sheets() -> dict[str, pd.DataFrame]:
     if not path.exists():
         return {}
     xl = pd.ExcelFile(path)
-    return {sheet: pd.read_excel(xl, sheet_name=sheet) for sheet in xl.sheet_names}
+    return {str(sheet): pd.read_excel(xl, sheet_name=sheet) for sheet in xl.sheet_names}
 
 
 @st.cache_data(ttl="5m")
