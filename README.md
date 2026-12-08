@@ -4,11 +4,7 @@
 
 Case Study 84 (Variant D) · AI and Prompt Engineering · B.Tech CSE 2025-29
 
-🔗 **Live app:** [PASTE-YOUR-STREAMLIT-LINK-HERE](https://PASTE-YOUR-STREAMLIT-LINK-HERE)
-📋 **Deliverables index:** [DELIVERABLES.md](DELIVERABLES.md)
-📄 **Report:** [07_report/report.pdf](07_report/report.pdf)
-
-> The live app is password protected to protect the free Gemini quota. The password is shared separately in the submission message.
+🔗 **Live app:** https://careercompass-dmfija9mtvb3ugtt9gplqv.streamlit.app/
 
 ---
 
