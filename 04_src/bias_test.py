@@ -119,6 +119,7 @@ def run_fairness_test(
 
     # 1. Career-gap paired comparisons (no_gap vs gap_6m / gap_12m / gap_explained)
     gap_df = df[df["variant"].str.startswith("gap_pair_")]
+    assert isinstance(gap_df, pd.DataFrame)
     for base_id, grp in gap_df.groupby("base_id"):
         base_row = grp[grp["gap_type"] == "no_gap"]
         if base_row.empty or pd.isna(base_row.iloc[0]["score"]):

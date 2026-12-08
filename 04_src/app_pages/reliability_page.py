@@ -117,7 +117,9 @@ else:
         fig_lat = go.Figure()
         palette_seq = PALETTE["chart"]
         for i, cid in enumerate(resumes_in_csv):
-            sub = rel_df[rel_df["resume_id"] == cid].sort_values("run_number")
+            sub_raw = rel_df[rel_df["resume_id"] == cid]
+            assert isinstance(sub_raw, pd.DataFrame)
+            sub = sub_raw.sort_values("run_number")
             fig_lat.add_trace(
                 go.Scatter(
                     x=sub["run_number"].tolist(),
