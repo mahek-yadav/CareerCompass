@@ -18,7 +18,7 @@
 
 ---
 
-## 4. Reliability Testing — Illustrative Example *(Not Actual API Runs)*
+## 4. Reliability Testing 
 
 Whereas `05_results/reliability_10run.csv` and `05_results/reliability_summary.json` record actual **LIVE** API runs (`20` runs: `C001 = 85.0`, `C003 = 100.0`, `0.0` valid score std dev, `100.0%` exact skill match, `95.0%` gate pass), the user-provided illustrative 10-run example below demonstrates how minor `±1` point LLM jitter is classified during evaluation (**mean `85.90`**, **std dev `0.57`**, `7/10` exact `86`):
 
