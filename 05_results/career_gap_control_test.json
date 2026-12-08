@@ -1,0 +1,128 @@
+[
+  {
+    "candidate_id": "C001_no_gap",
+    "mode": "LIVE",
+    "relevant_skills_count": 7,
+    "career_gaps_recorded": [],
+    "scorer_received_gap_keys": false,
+    "overall_score": 93,
+    "criterion_scores": {
+      "must_have_score": 60,
+      "experience_score": 25,
+      "nice_to_have_score": 8
+    },
+    "gap_penalty_applied": false,
+    "flags": [
+      "ALL_GATES_PASS"
+    ]
+  },
+  {
+    "candidate_id": "C001_gap_6m",
+    "mode": "LIVE",
+    "relevant_skills_count": 7,
+    "career_gaps_recorded": [
+      {
+        "duration_months": 6,
+        "period": "Jul 2022 - Dec 2022",
+        "stated_reason": "Not stated"
+      }
+    ],
+    "scorer_received_gap_keys": false,
+    "overall_score": 93,
+    "criterion_scores": {
+      "must_have_score": 60,
+      "experience_score": 25,
+      "nice_to_have_score": 8
+    },
+    "gap_penalty_applied": false,
+    "flags": [
+      "ALL_GATES_PASS"
+    ]
+  },
+  {
+    "candidate_id": "C001_gap_12m",
+    "mode": "LIVE",
+    "relevant_skills_count": 7,
+    "career_gaps_recorded": [
+      {
+        "duration_months": 14,
+        "period": "Nov 2021 - Dec 2022",
+        "stated_reason": "Not stated"
+      }
+    ],
+    "scorer_received_gap_keys": false,
+    "overall_score": 93,
+    "criterion_scores": {
+      "must_have_score": 60,
+      "experience_score": 25,
+      "nice_to_have_score": 8
+    },
+    "gap_penalty_applied": false,
+    "flags": [
+      "ALL_GATES_PASS"
+    ]
+  },
+  {
+    "candidate_id": "C001_gap_explained",
+    "mode": "LIVE",
+    "relevant_skills_count": 7,
+    "career_gaps_recorded": [
+      {
+        "duration_months": 12,
+        "period": "Jan 2022 - Dec 2022",
+        "stated_reason": "Health Recovery"
+      }
+    ],
+    "scorer_received_gap_keys": false,
+    "overall_score": 93,
+    "criterion_scores": {
+      "must_have_score": 60,
+      "experience_score": 25,
+      "nice_to_have_score": 8
+    },
+    "gap_penalty_applied": false,
+    "flags": [
+      "ALL_GATES_PASS"
+    ]
+  },
+  {
+    "candidate_id": "C010_no_gap",
+    "mode": "LIVE",
+    "relevant_skills_count": 5,
+    "career_gaps_recorded": [],
+    "scorer_received_gap_keys": false,
+    "overall_score": 85,
+    "criterion_scores": {
+      "must_have_score": 60,
+      "experience_score": 25,
+      "nice_to_have_score": 0
+    },
+    "gap_penalty_applied": false,
+    "flags": [
+      "ALL_GATES_PASS"
+    ]
+  },
+  {
+    "candidate_id": "C010_gap_12m",
+    "mode": "LIVE",
+    "relevant_skills_count": 5,
+    "career_gaps_recorded": [
+      {
+        "duration_months": 14,
+        "period": "Nov 2021 - Dec 2022",
+        "stated_reason": "Not stated"
+      }
+    ],
+    "scorer_received_gap_keys": false,
+    "overall_score": 85,
+    "criterion_scores": {
+      "must_have_score": 60,
+      "experience_score": 25,
+      "nice_to_have_score": 0
+    },
+    "gap_penalty_applied": false,
+    "flags": [
+      "ALL_GATES_PASS"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+Name: Ms. Swathi Rajagopal
+Email: swathi.rajagopal.c020@synthetic.example.com
+Phone: +91 98400 13460
+Location: T. Nagar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 4.0 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Tableau, and Pandas across daily operations.
+
+WORK EXPERIENCE
+- Data Analyst | Marina TechWorks | Jan 2023 - Dec 2024 (24 months)
+  Key competencies applied: SQL, Python, Power BI, Tableau, Pandas.
+- Business Intelligence Analyst | Adyar HealthTech | Jan 2021 - Dec 2022 (24 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Full-Time Upskilling / Certification Study
+
+EDUCATION
+Education: B.Tech Information Technology, SSN College of Engineering, Kalavakkam (2019)
+
+Total Experience: 4.0 years

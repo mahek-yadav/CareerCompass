@@ -1,0 +1,21 @@
+Name: Ms. Aishwarya Raghavan
+Email: aishwarya.raghavan.c016@synthetic.example.com
+Phone: +91 98406 12768
+Location: Tambaram, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 1.83 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, and Pandas across daily operations.
+
+WORK EXPERIENCE
+- Reporting Analyst | Thamirabarani Software | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: SQL, Python, Power BI, Pandas.
+- Data Analyst | Kaveri Cloud Systems | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: B.Tech Information Technology, Loyola College, Chennai (2019)
+
+Total Experience: 1.83 years

@@ -1,0 +1,24 @@
+Name: Mr. Deepak Narayanan
+Email: deepak.narayanan.c013@synthetic.example.com
+Phone: +91 98403 12249
+Location: Anna Nagar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 2.5 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Excel, NumPy, Tableau, and MySQL across daily operations.
+
+WORK EXPERIENCE
+- Business Intelligence Analyst | Pallava Digital Services | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: SQL, Python, Power BI, Excel, NumPy, Tableau, MySQL.
+- Reporting Analyst | Kaveri Cloud Systems | Jan 2021 - Dec 2022 (18 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.Tech Information Technology, SRM Institute of Science and Technology, Kattankulathur (2019)
+
+Total Experience: 2.5 years

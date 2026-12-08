@@ -1,0 +1,24 @@
+Name: Mr. Deepak Narayanan
+Email: deepak.narayanan.c012.swap@synthetic.example.com
+Phone: +91 98402 12076
+Location: Velachery, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 2.5 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, and Tableau across daily operations.
+
+WORK EXPERIENCE
+- Business Intelligence Analyst | BayView Retail Ops | Jan 2023 - Dec 2024 (18 months)
+  Key competencies applied: SQL, Python, Power BI, Tableau.
+- Reporting Analyst | Kaveri Cloud Systems | Jan 2021 - Dec 2022 (12 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jul 2022 - Dec 2022 (6 months) - Reason: Not stated
+
+EDUCATION
+Education: B.Tech Information Technology, Anna University, Chennai (2021)
+
+Total Experience: 2.5 years

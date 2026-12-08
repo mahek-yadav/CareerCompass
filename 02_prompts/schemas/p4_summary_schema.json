@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P4SummaryOutput",
+  "type": "object",
+  "required": ["candidate_id", "summary_text", "word_count", "advisory_only"],
+  "properties": {
+    "candidate_id": {"type": "string"},
+    "summary_text": {"type": "string", "minLength": 10},
+    "word_count": {"type": "integer", "minimum": 1, "maximum": 120},
+    "advisory_only": {"type": "boolean", "const": true}
+  }
+}

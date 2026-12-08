@@ -1,0 +1,21 @@
+Name: Ms. Keerthana Venkatesh
+Email: keerthana.venkatesh.c008@synthetic.example.com
+Phone: +91 98408 11384
+Location: Porur, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 3.5 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, AWS, Flask, and Pytest for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Junior API Engineer | BayView Retail Ops | Jan 2023 - Dec 2024 (18 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, AWS, Flask, Pytest.
+- Python Developer | Guindy Enterprise Solutions | Jan 2021 - Dec 2022 (24 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: B.E. Computer Science, SSN College of Engineering, Kalavakkam (2020)
+
+Total Experience: 3.5 years

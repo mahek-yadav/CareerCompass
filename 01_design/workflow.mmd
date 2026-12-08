@@ -1,0 +1,36 @@
+flowchart TD
+    START(["Recruiter Opens 5-Page CareerCompass App"]) --> NAV{"Select Workspace Page"}
+
+    NAV -->|"Page 2: Job Descriptions"| JD_IN["Enter Role Brief & Must-Have / Nice-to-Have"]
+    JD_IN --> P1["Prompt P1: Draft Structured JD JSON"]
+    P1 --> G1_P1{"Gate 1: Pydantic Schema Valid?"}
+    G1_P1 -->|"No (Retry once)"| P1
+    G1_P1 -->|"Yes"| JD_SAVE["Edit, Preview & Save JD Library"]
+
+    NAV -->|"Page 3: Resume Screening"| RES_IN["Upload PDF / DOCX / TXT or Select Fictional Dataset CV"]
+    JD_SAVE -->|"Loaded into Screening Dropdown"| RES_IN
+    RES_IN --> ANON["Stage 0: Deterministic PII Anonymisation"]
+    ANON --> P2["Prompt P2: Extract Skills + Verbatim Quotes + Gaps"]
+    P2 --> G1_P2{"Gate 1 & Gate 2: Valid JSON & Verbatim Quotes?"}
+    G1_P2 -->|"No (Retry / Strip Ungrounded)"| HR1[/"Flag for Human Verification"/]
+    G1_P2 -->|"Yes"| STRIP["build_scorer_input: Strip employment_continuity"]
+    HR1 --> STRIP
+
+    STRIP --> P3["Prompt P3: Gap-Blind Advisory Match Scorer (0-100)"]
+    P3 --> G1_P3{"Gate 1 & Gate 3: Sum=Overall & Delta <= 5?"}
+    G1_P3 -->|"Fail / Disparity"| HR2[/"Escalate: GATE1_P3_FAIL or GATE3_BIAS_DISPARITY"/]
+    G1_P3 -->|"Pass"| P4["Prompt P4: <=120-Word Neutral Evidence Brief"]
+    HR2 --> P4
+
+    P4 --> G4{"Gate 4: <=120 Words & Zero Protected Attrs?"}
+    G4 -->|"Fail"| HR3[/"Flag Tone Violation for Review"/]
+    G4 -->|"Pass"| SCREEN_UI["Display Score, Matched/Missing Skills, Quotes & Anon Text"]
+    HR3 --> SCREEN_UI
+
+    SCREEN_UI --> HUMAN{{"Mandatory Human Decision: Shortlist / Hold / Reject"}}
+    HUMAN --> LOG[("Append Human Decision Log + Results")]
+
+    LOG --> DASH["Page 1: Dashboard (KPIs, Recent Activity, Bias Mini-Charts)"]
+    LOG --> COMP["Page 4: Candidate Comparison (2-4 Side-by-Side, No Auto-Rank)"]
+    NAV -->|"Page 5: Bias Testing"| BIAS["Name Swap / Gender Swap / Career Gap Paired Audits"]
+    BIAS --> END(["Auditable, Human-Owned Chennai Recruitment Workflow"])

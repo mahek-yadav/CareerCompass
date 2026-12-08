@@ -1,0 +1,24 @@
+Name: Mr. Siddharth Sundaram
+Email: siddharth.sundaram.c019@synthetic.example.com
+Phone: +91 98409 13287
+Location: Thiruvanmiyur, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 2.33 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Excel, MySQL, Pandas, and NumPy across daily operations.
+
+WORK EXPERIENCE
+- Data Analyst | Kaveri Cloud Systems | Jan 2023 - Dec 2024 (18 months)
+  Key competencies applied: SQL, Python, Power BI, Excel, MySQL, Pandas, NumPy.
+- Reporting Analyst | Coromandel FinTech Pvt Ltd | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Health Recovery
+
+EDUCATION
+Education: B.Tech Information Technology, SRM Institute of Science and Technology, Kattankulathur (2018)
+
+Total Experience: 2.33 years

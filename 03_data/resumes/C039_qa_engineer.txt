@@ -1,0 +1,24 @@
+Name: Mr. Raghavan Parthasarathy
+Email: raghavan.parthasarathy.c039@synthetic.example.com
+Phone: +91 98409 16747
+Location: Thiruvanmiyur, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 3.33 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, JIRA, and Playwright.
+
+WORK EXPERIENCE
+- QA Automation Engineer | Thamirabarani Software | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: Python, Selenium, Pytest, JIRA, Playwright.
+- Software Test Engineer | Marina TechWorks | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Family Caregiving
+
+EDUCATION
+Education: B.E. Electronics & Communication, University of Madras, Chennai (2020)
+
+Total Experience: 3.33 years

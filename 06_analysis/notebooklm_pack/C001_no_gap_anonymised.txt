@@ -1,0 +1,17 @@
+Candidate ID: C001_no_gap
+Location: Adyar, Chennai
+
+PROFESSIONAL SUMMARY
+He brings 2.5 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, REST APIs, Django, AWS, and Docker for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Junior API Engineer | Madras Analytics Hub | Jan 2023 - Dec 2024 (18 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, REST APIs, Django, AWS, Docker.
+- Python Developer | Kaveri Cloud Systems | Jan 2021 - Dec 2022 (12 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: B.E. Computer Science, SRM Institute of Science and Technology, Kattankulathur (2021)
+
+Total Experience: 2.5 years

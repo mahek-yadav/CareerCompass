@@ -1,0 +1,24 @@
+Name: Ms. Aishwarya Raghavan
+Email: aishwarya.raghavan.c040@synthetic.example.com
+Phone: +91 98400 16920
+Location: T. Nagar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 2.0 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, CI/CD, and Playwright.
+
+WORK EXPERIENCE
+- Software Test Engineer | BayView Retail Ops | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Python, Selenium, Pytest, CI/CD, Playwright.
+- QA Automation Engineer | Pallava Digital Services | Jan 2021 - Dec 2022 (12 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Health Recovery
+
+EDUCATION
+Education: B.E. Electronics & Communication, Loyola College, Chennai (2020)
+
+Total Experience: 2.0 years

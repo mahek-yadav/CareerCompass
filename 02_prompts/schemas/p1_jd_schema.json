@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P1JobDescriptionOutput",
+  "type": "object",
+  "required": [
+    "role_title",
+    "location",
+    "must_have_skills",
+    "nice_to_have_skills",
+    "min_years_experience",
+    "responsibilities",
+    "scoring_rubric",
+    "inclusive_language_check",
+    "advisory_notice"
+  ],
+  "properties": {
+    "role_title": {"type": "string", "minLength": 2},
+    "location": {"type": "string", "minLength": 2},
+    "must_have_skills": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "nice_to_have_skills": {"type": "array", "items": {"type": "string"}},
+    "min_years_experience": {"type": "number", "minimum": 0},
+    "responsibilities": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "scoring_rubric": {
+      "type": "object",
+      "required": ["must_have_skills_weight", "experience_weight", "nice_to_have_weight"],
+      "properties": {
+        "must_have_skills_weight": {"type": "integer", "minimum": 0, "maximum": 100},
+        "experience_weight": {"type": "integer", "minimum": 0, "maximum": 100},
+        "nice_to_have_weight": {"type": "integer", "minimum": 0, "maximum": 100}
+      }
+    },
+    "inclusive_language_check": {"type": "string"},
+    "advisory_notice": {"type": "string"}
+  }
+}

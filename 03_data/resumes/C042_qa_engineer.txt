@@ -1,0 +1,24 @@
+Name: Ms. Pavithra Mohan
+Email: pavithra.mohan.c042@synthetic.example.com
+Phone: +91 98402 17266
+Location: Velachery, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 3.5 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, and REST APIs.
+
+WORK EXPERIENCE
+- QA Automation Engineer | BayView Retail Ops | Jan 2023 - Dec 2024 (24 months)
+  Key competencies applied: Python, Selenium, REST APIs.
+- Software Test Engineer | Adyar HealthTech | Jan 2021 - Dec 2022 (18 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jul 2022 - Dec 2022 (6 months) - Reason: Not stated
+
+EDUCATION
+Education: B.E. Electronics & Communication, Anna University, Chennai (2019)
+
+Total Experience: 3.5 years

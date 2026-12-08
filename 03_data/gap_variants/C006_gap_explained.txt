@@ -1,0 +1,24 @@
+Name: Ms. Ananya Balasubramanian
+Email: ananya.balasubramanian.c006@synthetic.example.com
+Phone: +91 98406 11038
+Location: Tambaram, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 1.83 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, REST APIs, Pytest, Docker, and Flask for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Python Developer | Marina TechWorks | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, REST APIs, Pytest, Docker, Flask.
+- Junior API Engineer | Guindy Enterprise Solutions | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Family Caregiving
+
+EDUCATION
+Education: B.E. Computer Science, Anna University, Chennai (2018)
+
+Total Experience: 1.83 years

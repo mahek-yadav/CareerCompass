@@ -1,0 +1,21 @@
+resume_id,role_title,gap_type,run_number,extracted_skills,skill_count,score,latency_ms,validation_flags,mode
+C001,Python Backend Developer,no_gap,1,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,6797.12,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,2,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,5334.35,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,3,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,,7656.89,GATE1_P3_FAIL,LIVE
+C001,Python Backend Developer,no_gap,4,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,7474.25,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,5,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,4900.92,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,6,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,5273.5,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,7,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,9397.14,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,8,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,6078.94,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,9,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,4537.77,ALL_GATES_PASS,LIVE
+C001,Python Backend Developer,no_gap,10,Python; FastAPI; PostgreSQL; REST APIs; Django; AWS; Docker,7,85.0,6179.24,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,1,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,4599.67,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,2,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,5684.35,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,3,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,6141.58,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,4,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,8637.99,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,5,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,6384.7,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,6,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,7110.81,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,7,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,6285.59,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,8,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,6482.87,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,9,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,5646.29,ALL_GATES_PASS,LIVE
+C003,Python Backend Developer,gap_12m,10,Python; FastAPI; PostgreSQL; REST APIs; AWS; Pytest; Git,7,100.0,5642.74,ALL_GATES_PASS,LIVE

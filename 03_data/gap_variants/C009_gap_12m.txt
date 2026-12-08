@@ -1,0 +1,24 @@
+Name: Mr. Senthil Kumar
+Email: senthil.kumar.c009@synthetic.example.com
+Phone: +91 98409 11557
+Location: Thiruvanmiyur, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 2.5 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, REST APIs, and Flask for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Python Developer | BayView Retail Ops | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, REST APIs, Flask.
+- Junior API Engineer | Guindy Enterprise Solutions | Jan 2021 - Dec 2022 (18 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.E. Computer Science, University of Madras, Chennai (2020)
+
+Total Experience: 2.5 years

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P2SkillExtractionOutput",
+  "type": "object",
+  "required": [
+    "candidate_id",
+    "relevant_experience",
+    "employment_continuity",
+    "advisory_notice"
+  ],
+  "properties": {
+    "candidate_id": {"type": "string", "minLength": 2},
+    "relevant_experience": {
+      "type": "object",
+      "required": ["skills", "years_experience", "roles", "education"],
+      "properties": {
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["skill", "evidence_quote"],
+            "properties": {
+              "skill": {"type": "string", "minLength": 1},
+              "evidence_quote": {"type": "string", "minLength": 2}
+            }
+          }
+        },
+        "years_experience": {"type": "number", "minimum": 0},
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["title", "organization", "duration_months", "start_end"],
+            "properties": {
+              "title": {"type": "string"},
+              "organization": {"type": "string"},
+              "duration_months": {"type": "integer", "minimum": 0},
+              "start_end": {"type": "string"}
+            }
+          }
+        },
+        "education": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["degree", "institution", "year"],
+            "properties": {
+              "degree": {"type": "string"},
+              "institution": {"type": "string"},
+              "year": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "employment_continuity": {
+      "type": "object",
+      "required": ["career_gaps", "continuity_note"],
+      "properties": {
+        "career_gaps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["duration_months", "period", "stated_reason"],
+            "properties": {
+              "duration_months": {"type": "integer", "minimum": 0},
+              "period": {"type": "string"},
+              "stated_reason": {"type": "string"}
+            }
+          }
+        },
+        "continuity_note": {"type": "string"}
+      }
+    },
+    "advisory_notice": {"type": "string"}
+  }
+}

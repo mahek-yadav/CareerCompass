@@ -1,0 +1,30 @@
+{
+  "role_title": "Python Backend Developer",
+  "location": "Chennai (OMR - Hybrid)",
+  "must_have_skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "REST APIs"
+  ],
+  "nice_to_have_skills": [
+    "Docker",
+    "Pytest"
+  ],
+  "min_years_experience": 2.0,
+  "responsibilities": [
+    "Design, build, and maintain efficient, secure, and reusable backend components and REST APIs using Python and FastAPI",
+    "Manage relational databases, write complex queries, and optimize performance using PostgreSQL",
+    "Collaborate with cross-functional teams in a hybrid work environment located in Chennai (OMR)",
+    "Participate in code reviews and maintain development standards focused on core competencies"
+  ],
+  "scoring_rubric": {
+    "must_have_skills_weight": 60,
+    "experience_weight": 25,
+    "nice_to_have_weight": 15
+  },
+  "inclusive_language_check": "PASS - No demographic, age, gender-coded phrasing, or career-gap exclusions present.",
+  "advisory_notice": "Draft generated for human recruiter review and client sign-off.",
+  "base_role_key": "python_dev",
+  "human_notes": "Role: Python Backend Developer\nLocation: Chennai (OMR - Hybrid)\nMinimum Experience: 2.0 years\nMust-Have Skills: Python, FastAPI, PostgreSQL, REST APIs\nNice-to-Have Skills: Docker, Pytest\nResponsibilities:\n- Design, build, and maintain efficient, secure, and reusable backend components and REST APIs using Python and FastAPI\n- Manage relational databases, write complex queries, and optimize performance using PostgreSQL\n- Collaborate with cross-functional teams in a hybrid work environment located in Chennai (OMR)\n- Participate in code reviews and maintain development standards focused on core competencies"
+}

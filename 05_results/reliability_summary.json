@@ -1,0 +1,30 @@
+{
+  "mode": "LIVE",
+  "runs_per_resume": 10,
+  "total_runs": 20,
+  "overall_exact_match_pct": 100.0,
+  "overall_mean_jaccard": 1.0,
+  "overall_mean_score_std_dev": 0.0,
+  "per_resume": [
+    {
+      "resume_id": "C001",
+      "n_runs": 10,
+      "exact_match_pct": 100.0,
+      "mean_jaccard_similarity": 1.0,
+      "mean_score": 85,
+      "score_std_dev": 0.0,
+      "mean_latency_ms": 6363.01,
+      "mode": "LIVE"
+    },
+    {
+      "resume_id": "C003",
+      "n_runs": 10,
+      "exact_match_pct": 100.0,
+      "mean_jaccard_similarity": 1.0,
+      "mean_score": 100,
+      "score_std_dev": 0.0,
+      "mean_latency_ms": 6261.66,
+      "mode": "LIVE"
+    }
+  ]
+}

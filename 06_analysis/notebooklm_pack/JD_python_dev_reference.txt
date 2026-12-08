@@ -1,0 +1,27 @@
+{
+  "jd_id": "JD_PYTHON_DEV",
+  "role_title": "Python Backend Developer",
+  "location": "Chennai (OMR - Hybrid)",
+  "must_have_skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "REST APIs"
+  ],
+  "nice_to_have_skills": [
+    "Docker",
+    "Pytest"
+  ],
+  "min_years_experience": 2.0,
+  "responsibilities": [
+    "Execute core Python Backend Developer tasks for CareerCompass Chennai clients.",
+    "Maintain documentation and collaborate with cross-functional teams."
+  ],
+  "scoring_rubric": {
+    "must_have_skills_weight": 60,
+    "experience_weight": 25,
+    "nice_to_have_weight": 15
+  },
+  "inclusive_language_check": "PASS - Synthetic inclusive JD.",
+  "advisory_notice": "Draft approved for advisory screening; human recruiter decides."
+}

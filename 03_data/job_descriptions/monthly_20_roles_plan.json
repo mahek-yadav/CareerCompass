@@ -1,0 +1,142 @@
+[
+  {
+    "req_id": "REQ-CHN-2026-01",
+    "role_key": "python_dev",
+    "role_title": "Python Backend Developer",
+    "location": "Chennai (OMR - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-02",
+    "role_key": "data_analyst",
+    "role_title": "Data Analyst",
+    "location": "Chennai (Guindy - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-03",
+    "role_key": "hr_exec",
+    "role_title": "HR Executive",
+    "location": "Chennai (T. Nagar - On-site)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-04",
+    "role_key": "customer_support",
+    "role_title": "Customer Support Specialist",
+    "location": "Chennai (Velachery - Shift/Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-05",
+    "role_key": "qa_engineer",
+    "role_title": "QA Automation Engineer",
+    "location": "Chennai (Adyar - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-06",
+    "role_key": "python_dev",
+    "role_title": "Python Backend Developer",
+    "location": "Chennai (OMR - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-07",
+    "role_key": "data_analyst",
+    "role_title": "Data Analyst",
+    "location": "Chennai (Guindy - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-08",
+    "role_key": "hr_exec",
+    "role_title": "HR Executive",
+    "location": "Chennai (T. Nagar - On-site)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-09",
+    "role_key": "customer_support",
+    "role_title": "Customer Support Specialist",
+    "location": "Chennai (Velachery - Shift/Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-10",
+    "role_key": "qa_engineer",
+    "role_title": "QA Automation Engineer",
+    "location": "Chennai (Adyar - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-11",
+    "role_key": "python_dev",
+    "role_title": "Python Backend Developer",
+    "location": "Chennai (OMR - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-12",
+    "role_key": "data_analyst",
+    "role_title": "Data Analyst",
+    "location": "Chennai (Guindy - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-13",
+    "role_key": "hr_exec",
+    "role_title": "HR Executive",
+    "location": "Chennai (T. Nagar - On-site)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-14",
+    "role_key": "customer_support",
+    "role_title": "Customer Support Specialist",
+    "location": "Chennai (Velachery - Shift/Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-15",
+    "role_key": "qa_engineer",
+    "role_title": "QA Automation Engineer",
+    "location": "Chennai (Adyar - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-16",
+    "role_key": "python_dev",
+    "role_title": "Python Backend Developer",
+    "location": "Chennai (OMR - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-17",
+    "role_key": "data_analyst",
+    "role_title": "Data Analyst",
+    "location": "Chennai (Guindy - Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-18",
+    "role_key": "hr_exec",
+    "role_title": "HR Executive",
+    "location": "Chennai (T. Nagar - On-site)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-19",
+    "role_key": "customer_support",
+    "role_title": "Customer Support Specialist",
+    "location": "Chennai (Velachery - Shift/Hybrid)",
+    "target_resumes_per_role": 50
+  },
+  {
+    "req_id": "REQ-CHN-2026-20",
+    "role_key": "qa_engineer",
+    "role_title": "QA Automation Engineer",
+    "location": "Chennai (Adyar - Hybrid)",
+    "target_resumes_per_role": 50
+  }
+]

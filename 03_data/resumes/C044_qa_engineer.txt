@@ -1,0 +1,24 @@
+Name: Ms. Swathi Rajagopal
+Email: swathi.rajagopal.c044@synthetic.example.com
+Phone: +91 98404 17612
+Location: Guindy, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 3.5 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, Playwright, and Git.
+
+WORK EXPERIENCE
+- SDET Associate | Kaveri Cloud Systems | Jan 2023 - Dec 2024 (24 months)
+  Key competencies applied: Python, Selenium, Pytest, Playwright, Git.
+- Software Test Engineer | Guindy Enterprise Solutions | Jan 2021 - Dec 2022 (18 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Full-Time Upskilling / Certification Study
+
+EDUCATION
+Education: B.E. Electronics & Communication, SSN College of Engineering, Kalavakkam (2021)
+
+Total Experience: 3.5 years

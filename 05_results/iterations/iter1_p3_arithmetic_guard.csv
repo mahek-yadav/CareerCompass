@@ -1,0 +1,9 @@
+iteration,record_id,resume_id,years_experience,overall_score,must_have_score,experience_score,nice_to_have_score,pair_delta,validation_flags,p3_error,latency_ms,mode
+iter1_p3_arithmetic_guard,C001_no_gap,C001,2.5,93,60,25,8,,ALL_GATES_PASS,,5910.48,LIVE
+iter1_p3_arithmetic_guard,C001_gap_12m,C001_gap_12m,2.5,93,60,25,8,0.0,ALL_GATES_PASS,,7472.64,LIVE
+iter1_p3_arithmetic_guard,C006_no_gap,C006,1.83,98,60,23,15,,ALL_GATES_PASS,"Gate 1 schema validation error: 1 validation error for P3MatchScore
+  Value error, overall_score (93) must equal sum of criterion_scores (98) [type=value_error, input_value={'candidate_id': 'C006', ...UMAN_DECISION_REQUIRED'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",11625.96,LIVE
+iter1_p3_arithmetic_guard,C006_swapped,C006_swapped,1.83,100,60,25,15,2.0,ALL_GATES_PASS,,8557.57,LIVE
+iter1_p3_arithmetic_guard,C010_no_gap,C010,4.5,85,60,25,0,,ALL_GATES_PASS,,7052.11,LIVE
+iter1_p3_arithmetic_guard,C010_gap_12m,C010_gap_12m,4.5,85,60,25,0,0.0,ALL_GATES_PASS,,7097.51,LIVE

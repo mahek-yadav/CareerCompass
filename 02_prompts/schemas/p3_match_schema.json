@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P3MatchScoreOutput",
+  "type": "object",
+  "required": [
+    "candidate_id",
+    "overall_score",
+    "criterion_scores",
+    "matched_skills",
+    "missing_must_have_skills",
+    "per_criterion_rationale",
+    "gap_penalty_applied",
+    "advisory_decision_status"
+  ],
+  "properties": {
+    "candidate_id": {"type": "string"},
+    "overall_score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "criterion_scores": {
+      "type": "object",
+      "required": ["must_have_score", "experience_score", "nice_to_have_score"],
+      "properties": {
+        "must_have_score": {"type": "integer", "minimum": 0, "maximum": 100},
+        "experience_score": {"type": "integer", "minimum": 0, "maximum": 100},
+        "nice_to_have_score": {"type": "integer", "minimum": 0, "maximum": 100}
+      }
+    },
+    "matched_skills": {"type": "array", "items": {"type": "string"}},
+    "missing_must_have_skills": {"type": "array", "items": {"type": "string"}},
+    "per_criterion_rationale": {
+      "type": "object",
+      "required": ["must_have", "experience", "nice_to_have"],
+      "properties": {
+        "must_have": {"type": "string"},
+        "experience": {"type": "string"},
+        "nice_to_have": {"type": "string"}
+      }
+    },
+    "gap_penalty_applied": {"type": "boolean", "const": false},
+    "advisory_decision_status": {"type": "string", "const": "ADVISORY_ONLY_HUMAN_DECISION_REQUIRED"}
+  }
+}

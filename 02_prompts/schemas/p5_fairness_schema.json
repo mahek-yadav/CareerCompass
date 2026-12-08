@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P5FairnessAuditOutput",
+  "type": "object",
+  "required": [
+    "pair_id",
+    "variant_label",
+    "baseline_score",
+    "variant_score",
+    "score_delta",
+    "abs_delta",
+    "skills_identical",
+    "fairness_status",
+    "audit_note"
+  ],
+  "properties": {
+    "pair_id": {"type": "string"},
+    "variant_label": {"type": "string"},
+    "baseline_score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "variant_score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "score_delta": {"type": "integer"},
+    "abs_delta": {"type": "integer", "minimum": 0},
+    "skills_identical": {"type": "boolean"},
+    "fairness_status": {"type": "string", "enum": ["PASS", "FLAGGED_FOR_HUMAN_REVIEW"]},
+    "audit_note": {"type": "string"}
+  }
+}

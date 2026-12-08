@@ -1,0 +1,14 @@
+{
+  "mode": "LIVE",
+  "total_audit_cases": 36,
+  "accuracy_pct_correct": 94.44,
+  "hallucination_count": 0,
+  "needs_human_review_count": 18,
+  "mean_precision": 1.0,
+  "mean_recall": 1.0,
+  "mean_f1": 1.0,
+  "verdict_counts": {
+    "Correct": 34,
+    "Partly correct": 2
+  }
+}

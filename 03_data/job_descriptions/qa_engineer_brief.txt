@@ -1,0 +1,1 @@
+Looking for a QA Automation Engineer in Adyar, Chennai with 2+ years experience. Must know Python, Selenium, Pytest, JIRA. Playwright and CI/CD are nice to have.

@@ -1,0 +1,24 @@
+Name: Mr. Siddharth Sundaram
+Email: siddharth.sundaram.c043@synthetic.example.com
+Phone: +91 98403 17439
+Location: Anna Nagar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 3.33 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, JIRA, Playwright, and Git.
+
+WORK EXPERIENCE
+- SDET Associate | Adyar HealthTech | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: Python, Selenium, Pytest, JIRA, Playwright, Git.
+- QA Automation Engineer | OMR Logistics AI | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.E. Electronics & Communication, SRM Institute of Science and Technology, Kattankulathur (2020)
+
+Total Experience: 3.33 years

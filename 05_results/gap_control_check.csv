@@ -1,0 +1,6 @@
+base_id,role_title,baseline_skills_count,gap_variant_gaps_recorded,scorer_received_gap_keys,baseline_score,gap_copy_score,skill_score_diff,must_have_diff,experience_diff,nice_to_have_diff,mode
+C001,python_dev,7,1,False,93.0,93.0,0.0,0.0,0.0,0.0,LIVE
+C002,python_dev,5,1,False,85.0,85.0,0.0,0.0,0.0,0.0,LIVE
+C003,python_dev,7,1,False,100.0,100.0,0.0,0.0,0.0,0.0,LIVE
+C006,python_dev,7,1,False,,,,,,,LIVE
+C007,python_dev,4,1,False,83.0,78.0,-5.0,-15.0,0.0,10.0,LIVE

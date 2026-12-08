@@ -1,0 +1,24 @@
+Name: Mr. Raghavan Parthasarathy
+Email: raghavan.parthasarathy.c015@synthetic.example.com
+Phone: +91 98405 12595
+Location: Perungudi (OMR), Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 4.0 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Excel, Pandas, and Tableau across daily operations.
+
+WORK EXPERIENCE
+- Business Intelligence Analyst | Coromandel FinTech Pvt Ltd | Jan 2023 - Dec 2024 (24 months)
+  Key competencies applied: SQL, Python, Power BI, Excel, Pandas, Tableau.
+- Reporting Analyst | Kaveri Cloud Systems | Jan 2021 - Dec 2022 (24 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.Tech Information Technology, University of Madras, Chennai (2019)
+
+Total Experience: 4.0 years

@@ -1,0 +1,24 @@
+Name: Mr. Harishankar Venkat
+Email: harishankar.venkat.c011@synthetic.example.com
+Phone: +91 98401 11903
+Location: Adyar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 4.5 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Excel, MySQL, NumPy, and Statistics across daily operations.
+
+WORK EXPERIENCE
+- Data Analyst | Pallava Digital Services | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: SQL, Python, Power BI, Excel, MySQL, NumPy, Statistics.
+- Business Intelligence Analyst | Marina TechWorks | Jan 2021 - Dec 2022 (24 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.Tech Information Technology, PSG College of Technology, Coimbatore (2018)
+
+Total Experience: 4.5 years

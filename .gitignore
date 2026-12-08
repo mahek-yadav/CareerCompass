@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+*.key
+
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Internal agent / presentation / demo directories (not pushed)
+.agents/
+08_viva/
+05_results/demo/
+
+# Runtime local logs
+*.log
+*.out

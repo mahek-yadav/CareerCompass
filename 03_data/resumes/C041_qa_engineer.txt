@@ -1,0 +1,21 @@
+Name: Mr. Nithish Murugan
+Email: nithish.murugan.c041@synthetic.example.com
+Phone: +91 98401 17093
+Location: Adyar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 2.83 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, JIRA, REST APIs, and Git.
+
+WORK EXPERIENCE
+- QA Automation Engineer | Kaveri Cloud Systems | Jan 2023 - Dec 2024 (24 months)
+  Key competencies applied: Python, Selenium, Pytest, JIRA, REST APIs, Git.
+- Software Test Engineer | Guindy Enterprise Solutions | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: B.E. Electronics & Communication, PSG College of Technology, Coimbatore (2018)
+
+Total Experience: 2.83 years

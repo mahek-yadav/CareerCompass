@@ -1,0 +1,24 @@
+Name: Mr. Nithish Murugan
+Email: nithish.murugan.c017@synthetic.example.com
+Phone: +91 98407 12941
+Location: Mylapore, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 3.5 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Excel, Statistics, Pandas, and MySQL across daily operations.
+
+WORK EXPERIENCE
+- Reporting Analyst | Adyar HealthTech | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: SQL, Python, Power BI, Excel, Statistics, Pandas, MySQL.
+- Business Intelligence Analyst | Marina TechWorks | Jan 2021 - Dec 2022 (12 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jul 2022 - Dec 2022 (6 months) - Reason: Not stated
+
+EDUCATION
+Education: B.Tech Information Technology, PSG College of Technology, Coimbatore (2021)
+
+Total Experience: 3.5 years

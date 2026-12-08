@@ -1,0 +1,24 @@
+Name: Ms. Kavya Srinivasan
+Email: kavya.srinivasan.c038@synthetic.example.com
+Phone: +91 98408 16574
+Location: Porur, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 3.33 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, JIRA, and CI/CD.
+
+WORK EXPERIENCE
+- Software Test Engineer | Madras Analytics Hub | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: Python, Selenium, Pytest, JIRA, CI/CD.
+- QA Automation Engineer | Pallava Digital Services | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.E. Electronics & Communication, SSN College of Engineering, Kalavakkam (2020)
+
+Total Experience: 3.33 years

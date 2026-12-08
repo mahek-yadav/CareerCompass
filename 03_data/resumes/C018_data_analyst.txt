@@ -1,0 +1,24 @@
+Name: Ms. Pavithra Mohan
+Email: pavithra.mohan.c018@synthetic.example.com
+Phone: +91 98408 13114
+Location: Porur, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 3.33 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Power BI, Excel, NumPy, Statistics, and MySQL across daily operations.
+
+WORK EXPERIENCE
+- Data Analyst | Marina TechWorks | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: SQL, Python, Power BI, Excel, NumPy, Statistics, MySQL.
+- Business Intelligence Analyst | OMR Logistics AI | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.Tech Information Technology, Anna University, Chennai (2018)
+
+Total Experience: 3.33 years

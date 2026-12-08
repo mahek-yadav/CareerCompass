@@ -1,0 +1,21 @@
+Name: Mr. Praveen Rajendran
+Email: praveen.rajendran.c005@synthetic.example.com
+Phone: +91 98405 10865
+Location: Perungudi (OMR), Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 3.0 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, REST APIs, Pytest, and Docker for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Backend Software Engineer | Adyar HealthTech | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, REST APIs, Pytest, Docker.
+- Python Developer | Kaveri Cloud Systems | Jan 2021 - Dec 2022 (24 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: B.E. Computer Science, PSG College of Technology, Coimbatore (2020)
+
+Total Experience: 3.0 years

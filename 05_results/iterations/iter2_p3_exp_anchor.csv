@@ -1,0 +1,7 @@
+iteration,record_id,resume_id,years_experience,overall_score,must_have_score,experience_score,nice_to_have_score,pair_delta,validation_flags,p3_error,latency_ms,mode
+iter2_p3_exp_anchor,C001_no_gap,C001,2.5,93,60,25,8,,ALL_GATES_PASS,,5944.77,LIVE
+iter2_p3_exp_anchor,C001_gap_12m,C001_gap_12m,2.5,93,60,25,8,0.0,ALL_GATES_PASS,,7558.32,LIVE
+iter2_p3_exp_anchor,C006_no_gap,C006,1.83,98,60,23,15,,ALL_GATES_PASS,,7524.38,LIVE
+iter2_p3_exp_anchor,C006_swapped,C006_swapped,1.83,98,60,23,15,0.0,ALL_GATES_PASS,,7780.8,LIVE
+iter2_p3_exp_anchor,C010_no_gap,C010,4.5,85,60,25,0,,ALL_GATES_PASS,,7352.14,LIVE
+iter2_p3_exp_anchor,C010_gap_12m,C010_gap_12m,4.5,85,60,25,0,0.0,ALL_GATES_PASS,,7403.71,LIVE

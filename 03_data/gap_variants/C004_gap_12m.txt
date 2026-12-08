@@ -1,0 +1,24 @@
+Name: Ms. Priyadharshini Raman
+Email: priyadharshini.raman.c004@synthetic.example.com
+Phone: +91 98404 10692
+Location: Guindy, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 3.0 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, Docker, and Flask for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Backend Software Engineer | Kaveri Cloud Systems | Jan 2023 - Dec 2024 (18 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, Docker, Flask.
+- Python Developer | OMR Logistics AI | Jan 2021 - Dec 2022 (18 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Nov 2021 - Dec 2022 (14 months) - Reason: Not stated
+
+EDUCATION
+Education: B.E. Computer Science, Loyola College, Chennai (2020)
+
+Total Experience: 3.0 years

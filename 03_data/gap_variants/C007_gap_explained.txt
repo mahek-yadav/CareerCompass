@@ -1,0 +1,24 @@
+Name: Mr. Vigneshwaran Balaji
+Email: vigneshwaran.balaji.c007@synthetic.example.com
+Phone: +91 98407 11211
+Location: Mylapore, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 3.0 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, Docker, and Git for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Python Developer | Pallava Digital Services | Jan 2023 - Dec 2024 (24 months)
+  Key competencies applied: Python, FastAPI, Docker, Git.
+- Backend Software Engineer | OMR Logistics AI | Jan 2021 - Dec 2022 (12 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Health Recovery
+
+EDUCATION
+Education: B.E. Computer Science, SRM Institute of Science and Technology, Kattankulathur (2018)
+
+Total Experience: 3.0 years

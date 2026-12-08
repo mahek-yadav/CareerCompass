@@ -1,0 +1,21 @@
+Name: Mr. Manoj Prabhakar
+Email: manoj.prabhakar.c021@synthetic.example.com
+Phone: +91 98401 13633
+Location: Adyar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 1.83 years of hands-on experience in HR Executive roles across Chennai.
+Managed end-to-end talent workflows covering Recruitment, Onboarding, Excel, and Payroll for growing regional teams.
+
+WORK EXPERIENCE
+- Talent Acquisition Associate | BayView Retail Ops | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Recruitment, Onboarding, Excel, Payroll.
+- People Operations Specialist | Pallava Digital Services | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: MBA Human Resources, University of Madras, Chennai (2021)
+
+Total Experience: 1.83 years

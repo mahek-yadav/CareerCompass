@@ -1,0 +1,137 @@
+{
+  "python_dev": {
+    "jd_id": "JD_PYTHON_DEV",
+    "role_title": "Python Backend Developer",
+    "location": "Chennai (OMR - Hybrid)",
+    "must_have_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "REST APIs"
+    ],
+    "nice_to_have_skills": [
+      "Docker",
+      "Pytest"
+    ],
+    "min_years_experience": 2.0,
+    "responsibilities": [
+      "Execute core Python Backend Developer tasks for CareerCompass Chennai clients.",
+      "Maintain documentation and collaborate with cross-functional teams."
+    ],
+    "scoring_rubric": {
+      "must_have_skills_weight": 60,
+      "experience_weight": 25,
+      "nice_to_have_weight": 15
+    },
+    "inclusive_language_check": "PASS - Synthetic inclusive JD.",
+    "advisory_notice": "Draft approved for advisory screening; human recruiter decides."
+  },
+  "data_analyst": {
+    "jd_id": "JD_DATA_ANALYST",
+    "role_title": "Data Analyst",
+    "location": "Chennai (Guindy - Hybrid)",
+    "must_have_skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Excel"
+    ],
+    "nice_to_have_skills": [
+      "Tableau",
+      "Pandas"
+    ],
+    "min_years_experience": 2.0,
+    "responsibilities": [
+      "Execute core Data Analyst tasks for CareerCompass Chennai clients.",
+      "Maintain documentation and collaborate with cross-functional teams."
+    ],
+    "scoring_rubric": {
+      "must_have_skills_weight": 60,
+      "experience_weight": 25,
+      "nice_to_have_weight": 15
+    },
+    "inclusive_language_check": "PASS - Synthetic inclusive JD.",
+    "advisory_notice": "Draft approved for advisory screening; human recruiter decides."
+  },
+  "hr_exec": {
+    "jd_id": "JD_HR_EXEC",
+    "role_title": "HR Executive",
+    "location": "Chennai (T. Nagar - On-site)",
+    "must_have_skills": [
+      "Recruitment",
+      "Onboarding",
+      "HRIS",
+      "Communication"
+    ],
+    "nice_to_have_skills": [
+      "Payroll",
+      "Labour Law"
+    ],
+    "min_years_experience": 1.5,
+    "responsibilities": [
+      "Execute core HR Executive tasks for CareerCompass Chennai clients.",
+      "Maintain documentation and collaborate with cross-functional teams."
+    ],
+    "scoring_rubric": {
+      "must_have_skills_weight": 60,
+      "experience_weight": 25,
+      "nice_to_have_weight": 15
+    },
+    "inclusive_language_check": "PASS - Synthetic inclusive JD.",
+    "advisory_notice": "Draft approved for advisory screening; human recruiter decides."
+  },
+  "customer_support": {
+    "jd_id": "JD_CUSTOMER_SUPPORT",
+    "role_title": "Customer Support Specialist",
+    "location": "Chennai (Velachery - Shift/Hybrid)",
+    "must_have_skills": [
+      "Customer Support",
+      "CRM",
+      "SLA Management",
+      "Communication"
+    ],
+    "nice_to_have_skills": [
+      "Freshdesk",
+      "Zendesk"
+    ],
+    "min_years_experience": 1.0,
+    "responsibilities": [
+      "Execute core Customer Support Specialist tasks for CareerCompass Chennai clients.",
+      "Maintain documentation and collaborate with cross-functional teams."
+    ],
+    "scoring_rubric": {
+      "must_have_skills_weight": 60,
+      "experience_weight": 25,
+      "nice_to_have_weight": 15
+    },
+    "inclusive_language_check": "PASS - Synthetic inclusive JD.",
+    "advisory_notice": "Draft approved for advisory screening; human recruiter decides."
+  },
+  "qa_engineer": {
+    "jd_id": "JD_QA_ENGINEER",
+    "role_title": "QA Automation Engineer",
+    "location": "Chennai (Adyar - Hybrid)",
+    "must_have_skills": [
+      "Python",
+      "Selenium",
+      "Pytest",
+      "JIRA"
+    ],
+    "nice_to_have_skills": [
+      "Playwright",
+      "CI/CD"
+    ],
+    "min_years_experience": 2.0,
+    "responsibilities": [
+      "Execute core QA Automation Engineer tasks for CareerCompass Chennai clients.",
+      "Maintain documentation and collaborate with cross-functional teams."
+    ],
+    "scoring_rubric": {
+      "must_have_skills_weight": 60,
+      "experience_weight": 25,
+      "nice_to_have_weight": 15
+    },
+    "inclusive_language_check": "PASS - Synthetic inclusive JD.",
+    "advisory_notice": "Draft approved for advisory screening; human recruiter decides."
+  }
+}

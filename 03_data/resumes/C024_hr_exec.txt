@@ -1,0 +1,24 @@
+Name: Ms. Divya Natarajan
+Email: divya.natarajan.c024@synthetic.example.com
+Phone: +91 98404 14152
+Location: Guindy, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 2.0 years of hands-on experience in HR Executive roles across Chennai.
+Managed end-to-end talent workflows covering Recruitment, Onboarding, HRIS, and Payroll for growing regional teams.
+
+WORK EXPERIENCE
+- Talent Acquisition Associate | Madras Analytics Hub | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Recruitment, Onboarding, HRIS, Payroll.
+- People Operations Specialist | BayView Retail Ops | Jan 2021 - Dec 2022 (12 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Family Caregiving
+
+EDUCATION
+Education: MBA Human Resources, Anna University, Chennai (2019)
+
+Total Experience: 2.0 years

@@ -1,0 +1,21 @@
+Name: Ms. Kavya Srinivasan
+Email: kavya.srinivasan.c014@synthetic.example.com
+Phone: +91 98404 12422
+Location: Guindy, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 2.33 years of hands-on experience in Data Analyst roles across Chennai.
+Built analytics pipelines and executive reports using SQL, Python, Tableau, and NumPy across daily operations.
+
+WORK EXPERIENCE
+- Reporting Analyst | Guindy Enterprise Solutions | Jan 2023 - Dec 2024 (18 months)
+  Key competencies applied: SQL, Python, Tableau, NumPy.
+- Data Analyst | Adyar HealthTech | Jan 2021 - Dec 2022 (10 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+EDUCATION
+Education: B.Tech Information Technology, SSN College of Engineering, Kalavakkam (2019)
+
+Total Experience: 2.33 years

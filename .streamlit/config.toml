@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#2F5D62"
+backgroundColor = "#F7F6F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+borderColor = "#E8E6E1"
+linkColor = "#2F5D62"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseRadius = "0.875rem"
+buttonRadius = "0.625rem"
+paddingTop = "2.25rem"
+paddingBottom = "2.5rem"
+showSidebarBorder = true
+chartCategoricalColors = ["#2F5D62", "#7FA6A0", "#C8A96A", "#B8B2A7", "#C98B84"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F6F3"
+textColor = "#1F2937"
+codeBackgroundColor = "#F7F6F3"
+codeTextColor = "#1F2937"
+borderColor = "#E8E6E1"
+primaryColor = "#2F5D62"
+linkColor = "#2F5D62"
+
+[client]
+toolbarMode = "minimal"

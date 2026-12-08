@@ -1,0 +1,24 @@
+Name: Mr. Deepak Narayanan
+Email: deepak.narayanan.c037@synthetic.example.com
+Phone: +91 98407 16401
+Location: Mylapore, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Male
+
+PROFESSIONAL SUMMARY
+He brings 2.5 years of hands-on experience in QA Automation Engineer roles across Chennai.
+Designed automated regression suites and defect tracking workflows with Python, Selenium, Pytest, JIRA, and CI/CD.
+
+WORK EXPERIENCE
+- SDET Associate | Adyar HealthTech | Jan 2023 - Dec 2024 (12 months)
+  Key competencies applied: Python, Selenium, Pytest, JIRA, CI/CD.
+- QA Automation Engineer | BayView Retail Ops | Jan 2021 - Dec 2022 (18 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jul 2022 - Dec 2022 (6 months) - Reason: Not stated
+
+EDUCATION
+Education: B.E. Electronics & Communication, SRM Institute of Science and Technology, Kattankulathur (2019)
+
+Total Experience: 2.5 years

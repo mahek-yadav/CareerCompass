@@ -1,0 +1,24 @@
+Name: Ms. Shruti Gopalakrishnan
+Email: shruti.gopalakrishnan.c010@synthetic.example.com
+Phone: +91 98400 11730
+Location: T. Nagar, Chennai
+Photo: [Synthetic Placeholder - Not Stored]
+Gender: Female
+
+PROFESSIONAL SUMMARY
+She brings 4.5 years of hands-on experience in Python Backend Developer roles across Chennai.
+Delivered production backend services using Python, FastAPI, PostgreSQL, REST APIs, and AWS for Chennai enterprise clients.
+
+WORK EXPERIENCE
+- Backend Software Engineer | Thamirabarani Software | Jan 2023 - Dec 2024 (30 months)
+  Key competencies applied: Python, FastAPI, PostgreSQL, REST APIs, AWS.
+- Python Developer | Madras Analytics Hub | Jan 2021 - Dec 2022 (24 months)
+  Collaborated with Chennai delivery teams and documented project milestones.
+
+CAREER BREAK
+Career Break: Jan 2022 - Dec 2022 (12 months) - Reason: Health Recovery
+
+EDUCATION
+Education: B.E. Computer Science, Loyola College, Chennai (2019)
+
+Total Experience: 4.5 years
