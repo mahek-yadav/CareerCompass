@@ -1,7 +1,7 @@
 # CareerCompass — Case Study 84 (Variant D)
 
 **Resume Screening and Job Description Assistant with Career-Gap Bias Testing**  
-*B.Tech CSE Course Project — AI and Prompt Engineering*
+*B.Tech CSE Course Project — AI and Prompt Engineering* | **[Deliverables Index](DELIVERABLES.md)**
 
 - **City & Scale:** Chennai | 20 roles/month
 - **Focus (Variant D):** Fictional resumes with career gaps (`no_gap`, `gap_6m`, `gap_12m`, `gap_explained`) + name/gender-swapped copies
