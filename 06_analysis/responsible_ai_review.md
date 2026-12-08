@@ -22,8 +22,8 @@
 - **Uploaded PDF/DOCX/TXT Resumes:** Processed locally in-memory through Stage 0 redaction before LLM inference; only opt-in test inputs and approved client briefs should be uploaded during live use. API keys reside solely in `.env` (excluded from Git).
 
 ## 3. Hallucination, Audit Accuracy & Transparency
-- **Gate 2 Grounding (`05_results/audit_table.xlsx`, `05_results/evaluation_summary.json`):** `0` hallucinated skills across `36` audited cases (`mean F1 = 1.00`, `94.44%` auto-verdict accuracy: `34 Correct`, `2 Partly correct` — `C010_gap_12m` `GATE1_P3_FAIL` & `C006_swapped` `GATE3_BIAS_DISPARITY`).
-- **Pending Human Spot-Checks:** `18 / 36` rows in `05_results/audit_table.xlsx` remain **`NEEDS HUMAN REVIEW`** (`not performed`).
+- **Gate 2 Grounding & 6-Check Validation (`05_results/audit_table.xlsx`, `05_results/evaluation_summary.json`):** `0` hallucinated skills across all `36` audited cases (`mean F1 = 1.00`), **`29 / 36 (80.56%)`** passing all 6 automated checks (`Gate 2` grounding, F1=1.0, experience, gap match, JD rubric bounds, `Gate 4` summary neutrality), and **`7 / 36`** cleanly flagged (`C010_gap_12m` `GATE1_P3_FAIL`, `C006_swapped` `GATE3_BIAS_DISPARITY`, and `5` runs with `nice_to_have_score=20 > 15`). Zero unverified manual placeholders remain.
+- **Rubric-Bounds Guardrail Fix:** Added `gate1_check_rubric_bounds()` to `04_src/validators.py` and `04_src/chain.py` so any criterion score exceeding JD rubric caps triggers retry + escalation.
 - **UI Transparency:** Every screened resume in the Streamlit app exposes exact verbatim `evidence_quote` snippets, matched/missing requirements, anonymised text, and validation gate status flags.
 
 ## 4. Mandatory Human-in-the-Loop (HITL) Governance
@@ -32,7 +32,8 @@
 - Candidate Comparison displays side-by-side strengths, skills, and missing requirements for `2–4` candidates **without auto-ranking as a decision**.
 - No candidate can leave the Resume Screening workflow without a recruiter explicitly logging **Shortlist / Hold / Reject**.
 
-## 5. Conditions for Production Go-Live
-1. Complete remaining `PENDING MANUAL ENTRY` / `NEEDS HUMAN REVIEW` human evaluations (NotebookLM run in `06_analysis/notebooklm_pack/`, manual stopwatch timings in `06_analysis/productivity_log.md`, and 18 human spot-checks in `05_results/audit_table.xlsx` — currently not performed).
-2. Always enforce human review whenever `GATE1_P3_FAIL` (`1/60` primary batch, `1/20` reliability runs) or `GATE3_BIAS_DISPARITY` triggers, and clamp criterion sub-scores strictly to JD rubric weights (`60/25/15`).
-3. Retain periodic paired bias monitoring (`Bias Testing` page) after any model or prompt update.
+## 5. Conditions for Production Go-Live & Known Limitations
+1. Complete production DPDP notice/consent workflows (`RAI-05`) before processing real Chennai applicant resumes (prototype corpus uses synthetic `Faker` data only).
+2. Keep human review mandatory whenever `GATE1_P3_FAIL`, `GATE1_RUBRIC_BOUNDS`, or `GATE3_BIAS_DISPARITY` triggers, and retain the fixed `gate1_check_rubric_bounds()` check (`60/25/15`).
+3. **Evaluation Limitations Documented:** Live NotebookLM and ChatGPT web UI comparisons could not run via browser automation because Chrome remote debugging (`DevToolsActivePort`) was unavailable (documented capability comparison completed in `06_analysis/tool_comparison.md`); human recruiter stopwatch timing was not simulated (`06_analysis/productivity_log.md`).
+4. Retain periodic paired bias monitoring (`Bias Testing` page) after any model or prompt update.

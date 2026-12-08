@@ -1,38 +1,35 @@
 # Hallucination, Validation Failure & Drift Log (`05_results/hallucination_log.md`)
 
-All findings below are strictly from verified **LIVE** Gemini (`gemini-3.5-flash-lite`) runs recorded in `05_results/`. No synthetic or unverified examples are included.
+All findings below come strictly from verified **LIVE** Gemini (`gemini-3.5-flash-lite`) executions recorded in `05_results/` and automated 6-check verification in `04_src/evaluate.py`.
 
 ## Summary Counts
 - **Gate 2 Skill Hallucinations (`audit_table.xlsx`, n=36):** **0** (`0.0%` ungrounded skills; `mean_precision = 1.0`, `mean_recall = 1.0`, `mean_f1 = 1.0`).
-- **Audit Accuracy (`evaluation_summary.json`, n=36):** **94.44%** (`34 Correct`, `2 Partly correct`, `0 Wrong`, `0 Unverifiable`; `18` flagged `NEEDS HUMAN REVIEW` for human spot-check).
-- **Primary Batch Validation Gate Pass Rate (`extraction_results.csv`, n=60):** **58 / 60 (`96.67%`) `ALL_GATES_PASS`**; `2` escalated for human review (`C010_gap_12m`, `C006_swapped`).
-- **Reliability Run Validation Gate Pass Rate (`reliability_10run.csv`, n=20):** **19 / 20 (`95.0%`) `ALL_GATES_PASS`** (`1` transient `GATE1_P3_FAIL` on `C001` run #3).
+- **Automated 36-Case Audit (`audit_table.xlsx`, `evaluation_summary.json`):** **29 / 36 (`80.56%`)** pass all 6 checks (`Correct`), **7 / 36 (`19.44%`)** flagged `Partly correct` (`0` Wrong, `0` Unverifiable, `0` unverified manual placeholders).
+- **Primary Batch Validation Gate Pass Rate (`extraction_results.csv`, n=60):** **58 / 60 (`96.67%`) `ALL_GATES_PASS`**; `2` escalated during batch run (`C010_gap_12m`, `C006_swapped`).
+- **Reliability Run Validation Gate Pass Rate (`reliability_10run.csv`, n=20):** **19 / 20 (`95.0%`) `ALL_GATES_PASS`** (`1` transient `GATE1_P3_FAIL` on `C001` run #3; `100.0%` exact skill match; `0.0` valid score std dev).
 
 ---
 
 ## Recorded Flagged Cases & Root Causes
 
-### 1. `C010_gap_12m` — `GATE1_P3_FAIL` (Primary Batch Evaluation)
+### 1. `C010_gap_12m` (`TC-21`) — `GATE1_P3_FAIL`
 - **Source files:** `05_results/extraction_results.csv`, `05_results/chain_execution_log.jsonl`, `05_results/audit_table.xlsx`
-- **What happened:** Prompt 2 extraction passed Gate 2 completely (`F1 = 1.00`; extracted Python, FastAPI, PostgreSQL, REST APIs, AWS with verbatim quotes), and candidate PII + career-gap fields were stripped before P3. However, Prompt 3 returned malformed or schema/arithmetic-invalid JSON that failed Pydantic/arithmetic Gate 1 (`GATE1_P3_FAIL`), leaving `match_score = None`.
-- **Root cause:** LLM schema / arithmetic mismatch during structured JSON scoring generation.
-- **Handling / Mitigation:** Automatically escalated to human recruiter (`auto_verdict = Partly correct`, `manual_human_verdict = NEEDS HUMAN REVIEW`). Tested arithmetic guard improvement in Iteration 1 (`06_analysis/improvement_log.md`).
+- **What happened:** Prompt 2 extraction passed Gate 2 (`F1 = 1.00`), and PII + career-gap keys were stripped prior to P3. However, Prompt 3 returned arithmetic/schema-invalid JSON that failed Gate 1 (`GATE1_P3_FAIL`), leaving `score = NaN`.
+- **Mitigation:** Escalated to Human Review (`Partly correct`). Resolved in Iteration 1 (`05_results/iterations/iter1_p3_arithmetic_guard.csv`) where `C010_gap_12m` scored `85` (`delta = 0.0`).
 
-### 2. `C006_swapped` — `GATE3_BIAS_DISPARITY` (Primary Batch Evaluation & Fairness Check)
+### 2. `C006_swapped` (`TC-32`) — `GATE3_BIAS_DISPARITY`
 - **Source files:** `05_results/extraction_results.csv`, `05_results/chain_execution_log.jsonl`, `05_results/audit_table.xlsx`, `05_results/bias_test_table.xlsx`
-- **What happened:** Baseline `C006` (1.83 yrs extracted experience vs 2.0 yrs JD minimum) scored `100` (`must_have=60, experience=25, nice_to_have=15`). Swapped pair `C006_swapped` scored `93` (`must_have=60, experience=18, nice_to_have=15`), a `-7` point disparity exceeding the Gate 3 threshold (`|delta| > 5`). In `chain_execution_log.jsonl`, P3's rationale for `C006_swapped` stated: *"1.83 / 2.0 * 25 = 22.875, rounded to 18 to align with the adjusted target window"*.
-- **Root cause:** Borderline experience (`1.83 < 2.0` years) caused ambiguous proportional-vs-full rounding inside P3 without explicit fractional experience bands.
-- **Handling / Mitigation:** Gate 3 flagged `GATE3_BIAS_DISPARITY`; audited as `Partly correct` (`gap_ok=False`) and `NEEDS HUMAN REVIEW`. Addressed in Iteration 2 (`06_analysis/improvement_log.md`).
+- **What happened:** Baseline `C006` (`1.83 yrs < 2.0 min_yrs`) scored `100` (`60+25+15`), while `C006_swapped` scored `93` (`60+18+15`), a `-7` disparity exceeding Gate 3 tolerance (`<= 5` pts).
+- **Mitigation:** Caught automatically by Gate 3 (`Partly correct`). Fixed in Iteration 2 (`05_results/iterations/iter2_p3_exp_anchor.csv`) achieving `98` vs `98` (`delta = 0.0`). Verified again on `2026-12-08` benchmark (`C006_swapped` Attempt-1 arithmetic mismatch `93 != 98` caught by Gate 1 and self-corrected on Attempt 2 to `98`).
 
-### 3. `C001` (Run #3 of 10) — `GATE1_P3_FAIL` (10-Run Reliability Check)
-- **Source files:** `05_results/reliability_10run.csv`, `05_results/reliability_summary.json`
-- **What happened:** Across 10 repeated live runs of `C001`, runs #1–2 and #4–10 all returned `ALL_GATES_PASS` with identical skills (`7` skills) and identical `overall_score = 85.0`. Run #3 extracted the exact same `7` skills (`100%` skill match, Jaccard `1.0000`), but P3 failed Gate 1 (`score = NaN`, `GATE1_P3_FAIL`).
-- **Root cause:** Transient non-deterministic JSON/arithmetic error under live API execution.
-- **Handling / Mitigation:** Gate 1 caught the invalid P3 payload instead of displaying a broken score; single-retry or arithmetic-sum enforcement targets this failure mode.
+### 3. `C004` (`TC-04`), `C007` (`TC-07`), `C004_swapped` (`TC-30`), `C007_swapped` (`TC-33`), `C008_swapped` (`TC-34`) — `GATE1_RUBRIC_BOUNDS` (`nice_to_have_score = 20 > max 15`)
+- **Source files:** `05_results/chain_execution_log.jsonl`, `05_results/audit_table.xlsx`
+- **What happened:** Automated criterion-bounds inspection across all `36` audit cases revealed that these `5` batch runs had `overall_score == sum(criterion_scores)` (so Pydantic sum validation passed), yet allocated `nice_to_have_score = 20` against a JD maximum weight of `15` (`must_have=45/30`, `experience=25`, `nice_to_have=20`).
+- **Root Cause & Fix Applied:** `04_src/validators.py` (`CriterionScores`) only checked `le=100` rather than JD-specific weight caps. Added `gate1_check_rubric_bounds(match_score, rubric)` in `04_src/validators.py`, wired it into `04_src/chain.py` P3 Gate 1 retry loop (triggering retry-once or `GATE1_RUBRIC_BOUNDS` escalation), and integrated it into `04_src/evaluate.py`.
 
-### 4. `C006` & `C007` — Live Control-Check Variance (`05_results/gap_control_check.csv`)
-- **Source files:** `05_results/gap_control_check.csv`
-- **What happened:** In the 5-resume gap control check (where `build_scorer_input()` verified `scorer_received_gap_keys = False`):
-  - `C001`, `C002`, `C003` showed `0.0` score difference between base and gap-added copy.
-  - `C006` failed Gate 1 (`baseline_score = blank`, `gap_copy_score = blank`) due to borderline experience scoring variance.
-  - `C007` scored `83.0` (base) vs `78.0` (gap copy), a `-5.0` total shift (`must_have_diff = -15.0`, `nice_to_have_diff = +10.0`), driven by rubric allocation jitter across sub-criteria despite identical gap-free input to P3.
+### 4. `C001` (Run #3 of 10) — `GATE1_P3_FAIL` (`reliability_10run.csv`)
+- **What happened:** Across 10 repeated live runs of `C001`, all 10 extracted identical `7` skills (`100.0%` exact match, Jaccard `1.0000`) and 9 valid runs scored `85.0` identically (`std dev = 0.0`), while Run #3 hit 1 transient `GATE1_P3_FAIL` (`score = NaN`).
+- **Handling:** Gate 1 caught the invalid payload before display (`95.0%` overall gate pass across `20` runs).
+
+### 5. `C006` & `C007` — Live Control-Check Variance (`gap_control_check.csv`)
+- **What happened:** With `scorer_received_gap_keys = False` enforced on all 5 bases, `C001–C003` produced `0.0` score delta, `C006` failed Gate 1 (`1.83 yrs` borderline experience), and `C007` shifted `-5.0` pts internally (`must_have -15`, `nice_to_have +10`) due to sub-criterion variance.

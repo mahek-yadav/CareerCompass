@@ -32,6 +32,7 @@ from validators import (
     P5FairnessAudit,
     anonymise_resume,
     build_scorer_input,
+    gate1_check_rubric_bounds,
     gate1_validate_schema,
     gate2_check_evidence_grounding,
     gate3_check_score_consistency,
@@ -322,6 +323,18 @@ class CareerCompassChain:
                 if attempt == 2:
                     flags.append("GATE1_P3_FAIL")
                     hr_reasons.append(g1_msg)
+                continue
+
+            bounds_ok, bounds_msg = gate1_check_rubric_bounds(p3_model, rubric)
+            if not bounds_ok:
+                step_logs.append(
+                    ChainStepLog("P3_Match", attempt, resp_p3.mode, resp_p3.latency_ms, False, bounds_msg)
+                )
+                retry_note_p3 = f"\n[RETRY FEEDBACK]: {bounds_msg}. Clamp sub-scores strictly to JD rubric weights."
+                if attempt == 2:
+                    flags.append("GATE1_RUBRIC_BOUNDS")
+                    hr_reasons.append(bounds_msg)
+                    match_obj = p3_model
                 continue
 
             if baseline_score_for_gate3 is not None:

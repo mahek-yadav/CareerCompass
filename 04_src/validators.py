@@ -350,6 +350,26 @@ def gate1_validate_schema(
         return False, None, f"Gate 1 schema validation error: {exc}"
 
 
+def gate1_check_rubric_bounds(
+    match_score: P3MatchScore, rubric: dict[str, Any]
+) -> Tuple[bool, str]:
+    """Verify each P3 criterion score stays within its JD scoring_rubric max weight."""
+    mh_max = int(rubric.get("must_have_skills_weight", 60))
+    ex_max = int(rubric.get("experience_weight", 25))
+    nh_max = int(rubric.get("nice_to_have_weight", 15))
+    cs = match_score.criterion_scores
+    violations: list[str] = []
+    if cs.must_have_score > mh_max:
+        violations.append(f"must_have_score={cs.must_have_score} > max {mh_max}")
+    if cs.experience_score > ex_max:
+        violations.append(f"experience_score={cs.experience_score} > max {ex_max}")
+    if cs.nice_to_have_score > nh_max:
+        violations.append(f"nice_to_have_score={cs.nice_to_have_score} > max {nh_max}")
+    if violations:
+        return False, "Gate 1 rubric bounds FAIL: " + "; ".join(violations)
+    return True, "Gate 1 rubric bounds PASS"
+
+
 # ---------------------------------------------------------------------------
 # Gate 2: Literal Substring Evidence Grounding (Anti-Hallucination)
 # ---------------------------------------------------------------------------

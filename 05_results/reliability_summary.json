@@ -2,6 +2,7 @@
   "mode": "LIVE",
   "runs_per_resume": 10,
   "total_runs": 20,
+  "overall_gate_pass_pct": 95.0,
   "overall_exact_match_pct": 100.0,
   "overall_mean_jaccard": 1.0,
   "overall_mean_score_std_dev": 0.0,
@@ -9,9 +10,11 @@
     {
       "resume_id": "C001",
       "n_runs": 10,
+      "valid_score_runs": 9,
+      "gate_pass_pct": 90.0,
       "exact_match_pct": 100.0,
       "mean_jaccard_similarity": 1.0,
-      "mean_score": 85,
+      "mean_score": 85.0,
       "score_std_dev": 0.0,
       "mean_latency_ms": 6363.01,
       "mode": "LIVE"
@@ -19,9 +22,11 @@
     {
       "resume_id": "C003",
       "n_runs": 10,
+      "valid_score_runs": 10,
+      "gate_pass_pct": 100.0,
       "exact_match_pct": 100.0,
       "mean_jaccard_similarity": 1.0,
-      "mean_score": 100,
+      "mean_score": 100.0,
       "score_std_dev": 0.0,
       "mean_latency_ms": 6261.66,
       "mode": "LIVE"

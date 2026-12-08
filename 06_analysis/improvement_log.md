@@ -54,3 +54,10 @@ Evaluated across 3 matched pairs covering every baseline failure mode observed i
 | `GATE3_BIAS_DISPARITY` Count | `1` (`C006_swapped`) | `0` | `0` |
 | `C006` Pair `\|Delta\|` | `7` (`100` vs `93`) | `2` (`98` vs `100`) | **`0`** (`98` vs `98`) |
 | Mean `P2+P3` Latency (where isolated) | `12,685.75 ms` (full `P2+P3+P4` batch mean) | `7,952.71 ms` (`P2+P3`) | **`7,260.69 ms`** (`P2+P3`) |
+
+---
+
+## Code Fix & Post-Audit Verification (`2026-12-08`)
+- **Issue Identified in Full 36-Case Audit (`04_src/evaluate.py`):** Automated rubric-bounds inspection across all `36` cases revealed `5` baseline/swapped runs (`TC-04` `C004`, `TC-07` `C007`, `TC-30` `C004_swapped`, `TC-33` `C007_swapped`, `TC-34` `C008_swapped`) where `nice_to_have_score = 20` exceeded the JD rubric ceiling of `15` while still satisfying `overall_score == sum(criterion_scores)`.
+- **Fix Implemented:** Added deterministic `gate1_check_rubric_bounds(match_score, rubric)` in [04_src/validators.py](file:///Users/mahekyadav/Downloads/career-compass/04_src/validators.py) and wired it into [04_src/chain.py](file:///Users/mahekyadav/Downloads/career-compass/04_src/chain.py) P3 validation (retrying once with explicit cap feedback or raising `GATE1_RUBRIC_BOUNDS`) and [04_src/evaluate.py](file:///Users/mahekyadav/Downloads/career-compass/04_src/evaluate.py).
+- **Live Verification (`2026-12-08` Benchmark):** Re-running `C001_no_gap` (`93 = 60+25+8`), `C003_gap_12m` (`100 = 60+25+15`), and `C006_swapped` (`98 = 60+23+15`) via `CareerCompassChain.run_candidate_chain()` kept every criterion within `60/25/15` caps and caught + self-corrected an Attempt-1 P3 arithmetic mismatch on `C006_swapped` (`93 != 98 -> 98` on Attempt 2).
