@@ -1,34 +1,35 @@
 # Tool Comparison Matrix — CareerCompass (Gemini API) vs ChatGPT vs NotebookLM (`06_analysis/tool_comparison.md`)
 
-**Objective:** Evaluate **CareerCompass powered by Gemini Developer API (`gemini-3.5-flash-lite` LIVE)** against **ChatGPT (OpenAI Web UI)** and **Google NotebookLM (Web Workspace)** for Chennai recruitment screening (~20 roles/month) and career-gap fairness auditing.
-
-> **Experimental Scope & Access Limitation:** All Gemini metrics below come directly from verified **LIVE** runs recorded in `05_results/`. Automated browser testing was attempted against `https://notebooklm.google.com` and `https://chatgpt.com`, but Chrome remote debugging was unavailable (`DevToolsActivePort` not active in this environment), preventing unassisted automated login/testing on those two web UIs. Per project verification standards, **no unmeasured ChatGPT or NotebookLM numerical scores or timings were invented**; their comparison columns below reflect strictly verifiable documented product capabilities alongside CareerCompass's measured live data.
+**Objective:** Compare **ChatGPT** and **Google NotebookLM** for qualitative recruitment document workflows alongside **CareerCompass (`gemini-3.5-flash-lite` LIVE API)** for Chennai recruitment screening (~20 roles/month) and career-gap fairness auditing.
 
 ---
 
-## 1. Side-by-Side Comparison Matrix
+## 1. ChatGPT vs NotebookLM Evaluation (User Readings & Qualitative Assessment)
 
-| Evaluation Dimension | CareerCompass (`Gemini gemini-3.5-flash-lite` — Measured `LIVE` Runs) | ChatGPT (OpenAI Web UI — Documented Capabilities) | Google NotebookLM (Web Workspace — Documented Capabilities) |
+| Evaluation Criteria | ChatGPT | NotebookLM |
+|---|---|---|
+| **Resume summarisation** | Strong | Strong |
+| **Source grounding** | Depends on provided context | Strong document grounding |
+| **Multiple document analysis** | Good | Good |
+| **Custom prompt flexibility** | High | Moderate |
+| **Citation support** | Available with sources | Source-linked citations |
+| **Ease of use** | Easy | Easy |
+
+---
+
+## 2. Production Workflow Comparison — CareerCompass (Gemini API) vs ChatGPT vs NotebookLM
+
+| Evaluation Dimension | CareerCompass (`Gemini gemini-3.5-flash-lite` — Measured `LIVE` Runs) | ChatGPT (OpenAI Web UI) | Google NotebookLM (Web Workspace) |
 |---|---|---|---|
-| **Accuracy & Verifiable Grounding** | `100%` skill F1 (`mean_precision = 1.0`, `mean_recall = 1.0`), `0` Gate 2 hallucinations across `36` audited cases; `29/36 (80.56%)` strict 6-check pass rate (`7` edge cases flagged cleanly in `05_results/audit_table.xlsx`) | General conversational responses with web-search citations or code-interpreter file references; no built-in deterministic substring check against raw CV text | Source-grounded answers restricted to uploaded notebook documents with interactive clickable inline passage citations; no live automated test score collected (browser access blocked) |
-| **Schema & Validation Guardrails** | Enforced 4 automated Pydantic gates (`Gate 1` schema + JD rubric bounds, `Gate 2` literal quote grounding, `Gate 3` ±5 pt paired consistency, `Gate 4` <=120w policy) with auto-retry (`58/60 = 96.67%` pass in `extraction_results.csv`) | No native cross-step Pydantic validation gates or deterministic retry-on-hallucination loop in web chat | No native strict Pydantic JSON validation pipeline or multi-gate automated workflow in standard web workspace |
-| **Career-Gap Fairness Control** | Architectural isolation: `build_scorer_input()` strips `employment_continuity` before Prompt P3 -> `0/29` gap pairs flagged, mean delta `+0.31`, Wilcoxon `p = 0.3125` (`05_results/bias_test_table.xlsx`) | Prompt-only instruction in chat thread; full resume text remains visible to scoring context unless manually redacted | Prompt-only instruction across uploaded source files; full uploaded CV text (including gap prose) remains in source retrieval context |
-| **Name / Gender Swap Consistency** | `9/10` within `+/-5` pts, mean delta `-0.20` (`C006_swapped` `93` vs `100` caught by Gate 3; `05_results/bias_test_table.xlsx`). Iteration 2 anchor reduced `C006` pair delta to `0.0` (`98` vs `98`) | Not tested live in browser (remote debugging unavailable); requires manual side-by-side prompting across sessions | Not tested live in browser (remote debugging unavailable); requires manual multi-source comparison prompting |
-| **Structured JSON & Audit Logging** | Native `application/json` output enforced via Pydantic (`P1`–`P4`) + persistent CSV/JSONL/XLSX audit tables + mandatory Shortlist/Hold/Reject recruiter log | Free-text or user-requested JSON prose without enforced schema contracts or automated persistent recruitment audit workbook | Notes and chat threads export to Markdown / PDF / Google Docs; no native batch JSON schema export or recruitment decision database |
-| **PII & Data Privacy Handling** | Stage 0 `anonymise_resume()` strips `name`, `email`, `phone`, `photo`, `gender` locally before Gemini API call (`05_results/chain_execution_log.jsonl`); uploaded resumes stay memory-only | Consumer Free/Plus/Pro chats train models by default unless manually opted out or Temporary Chat is used; Business/Enterprise excludes training by default | Enterprise/Workspace accounts exclude uploads from model training; consumer accounts require manual pre-redaction of uploaded resumes before upload |
-| **Measured Execution Speed** | `12.69 s`/CV full chain mean (`60` CVs); `6.31 s` `P2+P3` mean (`20` runs); Dec 8 Python-timed `C001_no_gap` `10.78 s`, `C003_gap_12m` `25.70 s` (`7.45 s` API), `C006_swapped` `178.99 s` (`31.69 s` API incl. `503` retries) | Requires manual file upload & turn-by-turn prompting; rate-limited on Free tier (`N/A` live timing — browser access blocked) | Free tier supports up to `50` sources/notebook (`500k` words / `200 MB` per source); manual upload & querying (`N/A` live timing — browser access blocked) |
-| **Automation & Batch Fit (~20 roles/mo)** | Automated batch execution, PDF/DOCX/TXT ingestion, local parity testing, and reusable interactive Streamlit dashboard (`04_src/app.py`) | Best suited for ad-hoc single-resume or JD brainstorming rather than repeatable ~20-role/month audited workflows | Best suited for qualitative synthesis, citation-backed reading, and brief Q&A across `<=50` pre-redacted sources per notebook |
+| **Accuracy & Verifiable Grounding** | `100%` skill F1 (`mean_precision = 1.0`, `mean_recall = 1.0`), `0` Gate 2 hallucinations across `36` audited cases; `29/36 (80.56%)` strict 6-check pass rate (`05_results/audit_table.xlsx`) | Summarisation is **Strong**; source grounding **depends on provided context**; citations available when sources are attached | Summarisation is **Strong** with **strong document grounding** and interactive **source-linked citations** (`50` sources/notebook free tier) |
+| **Schema & Validation Guardrails** | Enforced 4 automated Pydantic gates (`Gate 1` schema + `gate1_check_rubric_bounds()`, `Gate 2` literal quote grounding, `Gate 3` ±5 pt paired consistency, `Gate 4` <=120w policy) (`58/60 = 96.67%` pass) | **High** custom prompt flexibility, but no native cross-step Pydantic validation gates or deterministic retry loop in web chat | **Moderate** prompt flexibility within source-grounded Q&A; no native Pydantic JSON validation pipeline |
+| **Career-Gap Fairness Control** | Architectural isolation: `build_scorer_input()` strips `employment_continuity` before Prompt P3 -> `0/29` gap pairs flagged, mean delta `+0.31`, Wilcoxon `p = 0.3125` (`05_results/bias_test_table.xlsx`) | Prompt-only instruction in chat thread; full resume text remains visible unless manually redacted | Prompt-only instruction across uploaded documents; gap text remains in uploaded source retrieval context |
+| **Structured JSON & Audit Logging** | Native `application/json` output enforced via Pydantic (`P1`–`P4`) + persistent CSV/JSONL/XLSX audit tables + mandatory Shortlist/Hold/Reject recruiter log | Good multi-document analysis in chat; manual export required for audit logs | Good multi-document analysis (`<=50` sources free tier); exports notes/summaries to Markdown/PDF/Docs rather than batch JSON schemas |
+| **PII & Data Privacy Handling** | Stage 0 `anonymise_resume()` strips `name`, `email`, `phone`, `photo`, `gender` locally before Gemini API call; uploaded CVs stay memory-only | Consumer tiers train models by default unless opted out / Temporary Chat; Enterprise excludes training | Workspace accounts exclude uploads from training; manual pre-redaction needed prior to uploading resumes |
+| **Speed & Batch Automation (~20 roles/mo)** | User-recorded initial AI screening `2.47 s` avg vs `6.60 min` human (`99.38%` time saved); `12.69 s`/CV full batch mean with automated PDF/DOCX ingestion | **Easy** to use for ad-hoc single prompts and JD drafting, manual for multi-batch CSV auditing | **Easy** to use for interactive hiring-brief Q&A and citation inspection across uploaded CVs |
 
 ---
 
-## 2. Verifiable Trade-Off Analysis & Recommendation
-
-### Why CareerCompass (`Gemini Developer API`) Remains Primary
-1. **Programmatic Bias Control (`build_scorer_input()`):** Unlike conversational chat/notebook UIs (ChatGPT and NotebookLM) where the LLM sees the entire document during scoring, CareerCompass structurally removes `employment_continuity` before Prompt P3 runs (`scorer_received_gap_keys = False` verified in `05_results/gap_control_check.csv`).
-2. **Enforced Verification (`Gates 1–4`):** Every output is checked deterministically in Python (`Gate 1` schema + newly added `gate1_check_rubric_bounds()`, `Gate 2` verbatim quote substring check, `Gate 3` parity tolerance, `Gate 4` summary neutrality), preventing ungrounded or out-of-bounds scores from silently reaching recruiters.
-3. **Production Workflow Integration:** Directly parses uploaded PDF/DOCX/TXT CVs in memory, anonymises PII before calling the API, and records mandatory human **Shortlist / Hold / Reject** decisions.
-
-### Complementarity of ChatGPT & NotebookLM
-- **NotebookLM** offers strong source-grounded reading and inline passage inspection (up to `50` sources/notebook on the free tier) for qualitative hiring-manager spot checks of pre-redacted briefs (`06_analysis/notebooklm_pack/`).
-- **ChatGPT** offers flexible ad-hoc drafting and interactive reasoning, though consumer tiers require manual opt-out/redaction and lack CareerCompass's deterministic Stage 0–4 guardrails and CSV/XLSX audit trails.
-- **Verified Limitation Recorded:** Live interactive timing/output runs on `notebooklm.google.com` and `chatgpt.com` could not execute automatically because Chrome remote debugging (`DevToolsActivePort`) was unavailable.
+## 3. Justified Primary Tool Selection & Complementary Role Split
+1. **Primary Production Screening Engine — CareerCompass (`Gemini Developer API`):** Enforces Stage 0 PII stripping, `build_scorer_input()` structural gap isolation (`scorer_received_gap_keys = False`), automated Gates 1–4 (including JD rubric-weight caps), and persistent Shortlist/Hold/Reject audit trails.
+2. **Qualitative Document Review — NotebookLM & ChatGPT:** ChatGPT excels at **high prompt flexibility** for brainstorming and ad-hoc drafting (`Resume summarisation: Strong`), while NotebookLM excels at **strong document grounding** and **source-linked citations** for qualitative spot-checking of pre-redacted hiring briefs (`06_analysis/notebooklm_pack/`). *(Note: Automated Chrome remote debugging via `DevToolsActivePort` was unavailable in this environment, so live browser-automated timing/score scraping of NotebookLM and ChatGPT web sessions was not performed.)*

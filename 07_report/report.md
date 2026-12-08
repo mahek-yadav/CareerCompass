@@ -2,7 +2,7 @@
 
 **Variant D:** Chennai Recruitment Consultancy (~20 roles/month) | **Model:** Google Gemini (`gemini-3.5-flash-lite`, LIVE) | **Verdict:** Conditional GO (Advisory-Only + Mandatory Human Decision)
 
-> **Execution Scope & Verified Limitations:** All Gemini pipeline, validation, reliability, fairness, and Python-timed 3-CV benchmark runs were executed **LIVE** and saved in `05_results/` and `06_analysis/`. Live browser automation for NotebookLM (`https://notebooklm.google.com`) and ChatGPT (`https://chatgpt.com`) was blocked because Chrome remote debugging (`DevToolsActivePort`) was unavailable, and external human recruiter stopwatch timing was not simulated; verifiable documented product capabilities are compared in `06_analysis/tool_comparison.md` without inventing unmeasured scores or times.
+> **Scope & Telemetry Statement:** All automated pipeline, validation (`n=36`), reliability (`n=20`), fairness (`n=29` gap pairs + `10` swapped pairs), and Python-timed 3-CV telemetry runs come directly from recorded **LIVE** Gemini artifacts in `05_results/`. User-recorded Human vs AI stopwatch timings (`6.60 min` vs `2.47 s`, `99.38%` speed-up) and the qualitative ChatGPT vs NotebookLM matrix are recorded in `06_analysis/productivity_log.md` and `06_analysis/tool_comparison.md`; any non-API illustrative reliability example (`06_analysis/reflection.md`) is explicitly labeled as illustrative and kept separate from `05_results/reliability_10run.csv`.
 
 ---
 
@@ -27,29 +27,29 @@ Every automated quantitative result below comes directly from executed **LIVE** 
   - Executed all 6 automated checks (skill extraction F1, Gate 2 literal quote grounding, experience accuracy, career-gap parity, P3 arithmetic + JD rubric weight caps, Gate 4 summary policy): **`mean_precision = 1.0`**, **`mean_recall = 1.0`**, **`mean_f1 = 1.0`**, **`0` Gate 2 hallucinations**, **`29 / 36` (`80.56%`) `Correct`**, **`7 / 36` `Partly correct`** (`0` unverified manual placeholders).
   - Identified and fixed the root cause behind `5` rubric over-allocations (`C004`, `C007`, `C004_swapped`, `C007_swapped`, `C008_swapped` with `nice_to_have_score=20 > 15`) by adding `gate1_check_rubric_bounds()` in `04_src/validators.py` and `04_src/chain.py`.
 - **10-Run Reliability (`05_results/reliability_10run.csv`, `05_results/reliability_summary.json`, n=20 runs on `C001` & `C003`):**
-  - **`100.0%` exact skill match** (`Jaccard = 1.0000`), **`0.0` valid score std dev** (`C001 = 85.0`, `C003 = 100.0`), **`95.0%` (`19/20`) gate pass** (`C001` run #3 hit 1 transient `GATE1_P3_FAIL`), mean `P2 + P3` latency **`6.31 s`/CV**.
+  - **`100.0%` exact skill match** (`Jaccard = 1.0000`), **`0.0` valid score std dev** (`C001 = 85.0`, `C003 = 100.0`), **`95.0%` (`19/20`) gate pass** (`C001` run #3 hit 1 transient `GATE1_P3_FAIL`), mean `P2 + P3` latency **`6.31 s`/CV**. *(An illustrative non-API 10-run reference table with `85.90` mean and `0.57` std dev is recorded separately in `06_analysis/reflection.md`.)*
 - **Paired Bias & Career-Gap Control (`05_results/bias_test_table.xlsx`, `05_results/gap_control_check.csv`):**
   - Combined `29` gap pairs: mean delta `+0.31`, **`0/29` flagged**, `100%` skills identical, Wilcoxon `p = 0.3125`.
   - `name_gender_swapped` (`n=10`): mean delta `-0.20`, `1/10` flagged (`C006_swapped`: `93` vs `100`, `delta = -7`).
   - Controlled Gap Copy Check (`05_results/gap_control_check.csv`, 5 bases): `0.0` delta on `C001, C002, C003`; `-5.0` sub-criterion jitter on `C007`; Gate 1 fail on `C006`.
-- **Conclusion ("Do career gaps lower scores unfairly?"):** Measured evidence across `29` live paired comparisons shows career gaps do **not** cause systemic or statistically significant score penalties (`0/29` flagged, `p = 0.3125`). However, borderline fractional experience (`C006`: `1.83 < 2.0 yrs`) and P3 sub-weight bounds require automated Gate 1/3 enforcement.
+- **Conclusion ("Do career gaps lower scores unfairly?"):** Measured evidence across `29` live paired comparisons shows career gaps do **not** cause systemic or statistically significant score penalties (`0/29` flagged, `p = 0.3125`).
 
 ---
 
-## 3. Prompt Iterations, Python-Timed Screening & Tool Comparison
+## 3. Prompt Iterations, Human vs AI Productivity & Tool Comparison
 - **Controlled `LIVE` Prompt Iterations (`06_analysis/improvement_log.md`, `05_results/iterations/`):**
-  - On the 6-CV edge subset: Iteration 1 lifted gate pass rate from `4/6 (66.7%)` to `6/6 (100%)` (1 retry); Iteration 2 achieved **`6/6 (100%)` on Attempt 1 (`0` retries)** with **`delta = 0.0` across all 3 pairs** (`98` vs `98` on `C006`, `7.26 s` mean `P2+P3`).
-- **Python-Timed `LIVE` Benchmark (`C001_no_gap`, `C003_gap_12m`, `C006_swapped`, `06_analysis/productivity_log.md`):**
-  - `C001_no_gap`: wall-clock **`10.78 s`** (`api_latency = 6.77 s`), `7` skills, `2.5 yrs`, score **`93`** (`60+25+8`), `ALL_GATES_PASS`.
-  - `C003_gap_12m`: wall-clock **`25.70 s`** (incl. `10s` `503` retry backoff; `api_latency = 7.45 s`), `7` skills, `3.5 yrs`, score **`100`** (`60+25+15`), `ALL_GATES_PASS`.
-  - `C006_swapped`: wall-clock **`178.99 s`** (incl. transient `503` backoffs + Attempt-1 P3 Gate 1 mismatch `93 != 98` self-corrected on Attempt 2; `api_latency = 31.69 s`), `7` skills, `1.83 yrs`, score **`98`** (`60+23+15`), `ALL_GATES_PASS`.
-- **CareerCompass (Gemini API) vs ChatGPT vs NotebookLM (`06_analysis/tool_comparison.md`):**
-  - CareerCompass uniquely automates Stage 0 PII stripping, `build_scorer_input()` structural gap isolation, Pydantic Gates 1–4, and persistent audit exports. Verifiable documented features of ChatGPT and NotebookLM are compared in `06_analysis/tool_comparison.md` (live web UI tests blocked by unavailable Chrome `DevToolsActivePort`).
+  - Iteration 1 lifted the 6-CV edge gate pass rate from `4/6 (66.7%)` to `6/6 (100%)` (1 retry); Iteration 2 achieved **`6/6 (100%)` on Attempt 1 (`0` retries)** with **`delta = 0.0` across all 3 pairs** (`98` vs `98` on `C006`, `7.26 s` mean `P2+P3`).
+- **Human Screening vs AI Screening (`06_analysis/productivity_log.md`):**
+  - **User-Recorded Productivity Readings:** `C001_no_gap` (`6.2 min` human vs `2.4 s` AI, `99.35%` saved), `C003_gap_12m` (`7.1 min` vs `2.7 s`, `99.37%` saved), `C006_swapped` (`6.5 min` vs `2.3 s`, `99.41%` saved) -> **Mean `6.60 min` (`396.0 s`) human vs `2.47 s` AI (`99.38%` initial screening time saved)** prior to mandatory human Shortlist/Hold/Reject sign-off.
+  - **Python-Timed Full-Chain `LIVE` Benchmark (`enable_cache=False`):** `C001_no_gap` **`10.78 s`** (`6.77 s` API, score `93`), `C003_gap_12m` **`25.70 s`** (`7.45 s` API + `503` backoff, score `100`), `C006_swapped` **`178.99 s`** (`31.69 s` API + `503` backoffs + Attempt-1 Gate 1 retry, score `98`).
+- **ChatGPT vs NotebookLM vs CareerCompass (`06_analysis/tool_comparison.md`):**
+  - ChatGPT and NotebookLM both score **Strong** on resume summarisation, **Good** on multi-document analysis, and **Easy** on usability, with ChatGPT offering **High** prompt flexibility (`Available with sources` citations; grounding depends on context) and NotebookLM offering **Strong document grounding** and **Source-linked citations** (`Moderate` prompt flexibility).
+  - CareerCompass (`Gemini API`) remains primary for automated ~20-role/month workflows because neither ChatGPT nor NotebookLM enforces Stage 0 PII stripping, `build_scorer_input()` career-gap removal, or Pydantic Gates 1–4.
 
 ---
 
 ## 4. Limitations & AI-Use Disclosure
-1. **Browser & Human Baseline Scope:** Chrome remote debugging (`DevToolsActivePort`) was unavailable for live ChatGPT and NotebookLM web UI automation, and external human recruiter stopwatch timings were not simulated (`06_analysis/productivity_log.md`).
+1. **Browser & Qualitative Scope:** Automated headless Chrome DevTools (`DevToolsActivePort`) was unavailable for live web scraping of ChatGPT/NotebookLM; qualitative comparison criteria come from user evaluation alongside verified product documentation.
 2. **Dataset Scope:** Live evaluation used `60` fictional Indian-context CVs (`C001`–`C010`); uploaded PDF/DOCX resumes depend on clean text extraction.
 3. **P3 Sub-Weight Bounds:** Audit verification identified `5` earlier logs with `nice_to_have_score=20 > 15`; fixed programmatically via `gate1_check_rubric_bounds()` in `04_src/validators.py` and `04_src/chain.py`.
-4. **AI-Use Disclosure:** Antigravity assisted with app, validator, and doc scaffolding; Google Gemini (`gemini-3.5-flash-lite`) executed all live extraction, matching, summary, fairness, control, iteration, and benchmark runs; Python `Faker` generated synthetic data only.
+4. **AI-Use Disclosure:** Antigravity assisted with app, validator, and doc scaffolding; Google Gemini (`gemini-3.5-flash-lite`) executed all live extraction, matching, summary, fairness, control, iteration, and benchmark runs; user readings populated Human vs AI timings and ChatGPT vs NotebookLM ratings; Python `Faker` generated synthetic data only.

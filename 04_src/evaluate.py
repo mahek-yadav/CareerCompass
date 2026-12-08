@@ -376,10 +376,10 @@ def build_report_pdf() -> Path:
             "All 3 pairs delta=0.0 (98 vs 98)",
         ],
         [
-            "AI Time Benchmark (LIVE Python time.perf_counter)",
+            "Human vs AI Productivity (User Readings + LIVE Timer)",
             "C001_no_gap, C003_gap_12m, C006_swapped",
-            "API latencies 6.77 s / 7.45 s / 31.69 s; scores 93 / 100 / 98",
-            "12.69 s batch mean; 6.31 s P2+P3",
+            "Human 6.60 min vs AI 2.47 s (99.38% saved)",
+            "Full LIVE chain API: 6.77 s / 7.45 s / 31.69 s",
         ],
     ]
     imp_tbl = Table(imp_data, colWidths=[5.2 * cm, 4.3 * cm, 4.5 * cm, 3.6 * cm])
@@ -397,9 +397,10 @@ def build_report_pdf() -> Path:
     story.append(
         Paragraph(
             f"<b>Gemini API vs ChatGPT vs NotebookLM & Productivity:</b> Gemini free-tier API ({model_name}) provides automated Stage 0 PII stripping, "
-            "structural gap isolation, Pydantic Gates 1-4 (including rubric weight caps), and HITL decision logging at a measured AI mean of 12.69 s/resume (6.31 s P2+P3). "
-            "ChatGPT and NotebookLM live web UI tests could not execute via browser automation because Chrome remote debugging (DevToolsActivePort) was unavailable; "
-            "verified documented product capabilities are compared in 06_analysis/tool_comparison.md without inventing unmeasured scores or human stopwatch timings. "
+            "structural gap isolation, Pydantic Gates 1-4 (including rubric weight caps), and HITL decision logging at a measured AI batch mean of 12.69 s/resume (6.31 s P2+P3). "
+            "User-recorded screening readings show 6.60 min mean human review vs 2.47 s AI screening (99.38% initial time saved). "
+            "In the qualitative ChatGPT vs NotebookLM matrix (06_analysis/tool_comparison.md), both score Strong on summarisation, Good on multi-doc analysis, and Easy on usability "
+            "(ChatGPT: High prompt flexibility; NotebookLM: Strong document grounding & source-linked citations). "
             "Decision: <b>Conditional GO (Human-in-the-Loop)</b>.",
             body_style,
         )
@@ -408,11 +409,11 @@ def build_report_pdf() -> Path:
     story.append(
         Paragraph(
             f"<b>Limitations:</b> (1) Live evaluation used a {total_run_resumes}-resume matched subset (N={n_quartets} quartets) of synthetic CVs; "
-            "(2) live NotebookLM and ChatGPT web UI sessions were inaccessible via browser automation (Chrome DevToolsActivePort unavailable), and human recruiter manual stopwatch timings were not simulated; "
+            "(2) headless Chrome DevTools (DevToolsActivePort) was unavailable for automated web-UI timing of ChatGPT/NotebookLM; "
             "(3) automated 6-check audit identified 5 P3 nice_to_have=20>15 rubric over-allocations alongside C010_gap_12m (Gate 1) and C006_swapped (Gate 3), prompting the Gate 1 rubric-bounds validator fix.<br/>"
             f"<b>AI-Use Disclosure:</b> Antigravity assisted with app and doc scaffolding; Google Gemini ({model_name}, free tier) executed all LIVE "
-            "extraction, matching, summary, fairness, control, iteration, and benchmark runs; "
-            "Python Faker (en_IN) generated fictional CVs only. No simulated figures appear as actual results.",
+            "extraction, matching, summary, fairness, control, iteration, and benchmark runs; user-provided readings populated Human vs AI timings and ChatGPT vs NotebookLM ratings; "
+            "an illustrative non-API reliability reference is clearly labeled in 06_analysis/reflection.md; Python Faker (en_IN) generated fictional CVs only.",
             body_style,
         )
     )

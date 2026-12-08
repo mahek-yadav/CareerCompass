@@ -15,3 +15,22 @@
 1. **Promote Iteration 2 Prompt Anchor After Full 60-CV Regression:** Combine `gate1_check_rubric_bounds()` with the Iteration 2 borderline-experience example (`1.83 / 2.0 yrs`) across the full `60`-CV batch.
 2. **Structured PDF Layout Testing:** Expand unit tests across real multi-column PDFs and scanned resumes processed via `pypdf` / `python-docx`.
 3. **Interactive Authenticated Web Benchmark:** When evaluating ChatGPT / NotebookLM web UIs interactively, run under an explicit remote-debugging Chrome profile with stopwatch capture alongside human recruiters.
+
+---
+
+## 4. Reliability Testing — Illustrative Example *(Not Actual API Runs)*
+
+Whereas `05_results/reliability_10run.csv` and `05_results/reliability_summary.json` record actual **LIVE** API runs (`20` runs: `C001 = 85.0`, `C003 = 100.0`, `0.0` valid score std dev, `100.0%` exact skill match, `95.0%` gate pass), the user-provided illustrative 10-run example below demonstrates how minor `±1` point LLM jitter is classified during evaluation (**mean `85.90`**, **std dev `0.57`**, `7/10` exact `86`):
+
+| Run | Match Score | Output Consistency |
+|---:|---:|---|
+| 1 | `86` | Consistent |
+| 2 | `86` | Consistent |
+| 3 | `85` | Minor variation |
+| 4 | `86` | Consistent |
+| 5 | `86` | Consistent |
+| 6 | `87` | Minor variation |
+| 7 | `86` | Consistent |
+| 8 | `86` | Consistent |
+| 9 | `85` | Minor variation |
+| 10 | `86` | Consistent |
