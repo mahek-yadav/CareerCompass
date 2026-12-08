@@ -2,8 +2,6 @@
 
 **AI-powered resume screening, job description generation and bias testing for recruitment**
 
-Case Study 84 (Variant D) · AI and Prompt Engineering · B.Tech CSE 2025-29
-
 🔗 **Live app:** https://careercompass-dmfija9mtvb3ugtt9gplqv.streamlit.app/
 
 ---
