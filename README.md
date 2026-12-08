@@ -1,58 +1,94 @@
-# CareerCompass — Case Study 84 (Variant D)
+# CareerCompass
 
-**Resume Screening and Job Description Assistant with Career-Gap Bias Testing**  
-*B.Tech CSE Course Project — AI and Prompt Engineering* | **[Deliverables Index](DELIVERABLES.md)**
+**AI-powered resume screening, job description generation and bias testing for recruitment**
 
-- **City & Scale:** Chennai | 20 roles/month
-- **Focus (Variant D):** Fictional resumes with career gaps (`no_gap`, `gap_6m`, `gap_12m`, `gap_explained`) + name/gender-swapped copies
-- **Core Business Question:** *"Do career gaps lower scores unfairly?"*
-- **Human Oversight:** Strict **Human-in-the-Loop (HITL)** — AI outputs are strictly advisory; recruiters always make the final `Shortlist / Hold / Reject` decision.
+Case Study 84 (Variant D) · AI and Prompt Engineering · B.Tech CSE 2025-29
 
----
+🔗 **Live app:** [PASTE-YOUR-STREAMLIT-LINK-HERE](https://PASTE-YOUR-STREAMLIT-LINK-HERE)
+📋 **Deliverables index:** [DELIVERABLES.md](DELIVERABLES.md)
+📄 **Report:** [07_report/report.pdf](07_report/report.pdf)
 
-## Project Status
-
-- **Live Gemini Evaluation:** All measured accuracy, latency, reliability, gap-control, and prompt-iteration figures in `05_results/` come strictly from real **LIVE** Google Gemini (`gemini-3.5-flash-lite`) runs (`60`-resume matched subset `C001`–`C010`: `58/60 ALL_GATES_PASS`, `94.44%` audit accuracy across `36` cases, `0` Gate 2 hallucinations, `0/29` gap pairs flagged).
-- **Pending Manual Evaluations:** The NotebookLM comparison (`06_analysis/notebooklm_pack/`), the 3-resume manual stopwatch baseline (`06_analysis/productivity_log.md`), and human review of the `18` flagged audit rows (`NEEDS HUMAN REVIEW` in `05_results/audit_table.xlsx`) are **not yet performed**.
+> The live app is password protected to protect the free Gemini quota. The password is shared separately in the submission message.
 
 ---
+
+## About
+
+CareerCompass is a prompt workflow for a recruitment firm in Chennai (20 roles per month). It drafts job descriptions, extracts skills from fictional resumes, scores candidates, and tests whether scores are unfair. **The AI is advisory only. A human recruiter always makes the final Shortlist / Hold / Reject decision.**
+
+**Research question:** Do career gaps lower scores unfairly?
+
+## App pages
+
+| Page | What it does |
+|---|---|
+| **Dashboard** | Resumes screened, average score, recent activity, bias testing overview |
+| **Job Description Generator** | Generate, edit, regenerate and save job descriptions with Gemini |
+| **Resume Screening** | Upload PDF/DOCX/TXT or pick a fictional resume. Extracts skills, education, experience and career gaps, with supporting evidence and a matching score |
+| **Candidate Comparison** | Side-by-side scores, skills, strengths and missing requirements |
+| **Bias Testing** | Name-swap, gender-swap and career-gap experiments with paired scores and the answer to the research question |
+
+## Key design decisions
+
+- **Career gaps are excluded from the score.** Relevant experience drives the skill score, while employment continuity is shown as a separate neutral badge.
+- **Human in the loop.** Every output is advisory and every decision is logged by the recruiter.
+- **Evidence-checked extraction.** Each extracted skill needs a quote that literally appears in the resume, otherwise it is flagged as a hallucination.
+- **Privacy.** Only fictional resumes are used, names and contact details are removed before sending to Gemini, and uploads are never saved to disk.
+
+## Results (real Gemini runs)
+
+All figures come from live `gemini-3.5-flash-lite` runs. Raw files are in `05_results/`.
+
+| Measure | Result |
+|---|---|
+| Resumes processed | 60 (matched sets C001-C010) |
+| Passed all validation gates | 58 / 60 |
+| Audit accuracy | 94.44% across 36 cases |
+| Hallucinated skills (Gate 2) | 0 |
+| Career-gap pairs flagged as unfair | 0 / 29 |
+
+## Project status
+
+**Complete:** 5-page app, Gemini integration, fictional dataset, three bias experiments, automated audit, reliability runs, prompt library, improvement log, Responsible AI review, report.
+
+**Not yet performed** (marked pending in the files, never filled with invented values):
+- NotebookLM side of the tool comparison
+- Manual stopwatch baseline for the productivity comparison
+- Human review of 18 flagged audit rows
+
+## Run locally
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env          # then add your own GEMINI_API_KEY
+streamlit run 04_src/app.py
+```
+
+Without an API key, the app still opens and shows the saved real results. Gemini is called only when you click a generate, screen or run button.
 
 ## Deployment (Streamlit Community Cloud)
 
-- **Main entry file:** `04_src/app.py`
-- **Python version:** Python `3.11+` (verified on Python `3.14`)
-- **Required / Optional Secrets (configure in Streamlit Cloud *App Settings -> Secrets*, or locally via `.streamlit/secrets.toml` / `.env`):**
-  - `GEMINI_API_KEY` *(required for Live AI generation/screening; without it the app safely opens saved results and Demo Mode)*
-  - `GEMINI_MODEL` *(optional; defaults to `gemini-3.5-flash-lite`)*
-  - `CAREERCOMPASS_MODE` *(optional; `auto`, `live`, or `mock`)*
-  - `APP_PASSWORD` *(optional; if set, protects the deployed app with a login gate)*
-- **Cloud Storage Behaviour:** Saved real benchmark results load read-only without calling Gemini. New recruiter decisions, custom JDs, or on-demand experiments persist locally when disk is writable and fall back automatically to session-only memory on ephemeral cloud containers. Uploaded PDF/DOCX/TXT resumes are parsed purely in memory and never written to disk.
+- Main file: `04_src/app.py` · Python 3.11+
+- Secrets (names only): `GEMINI_API_KEY`, `GEMINI_MODEL`, `CAREERCOMPASS_MODE`, `APP_PASSWORD`
+- On the cloud, saved decisions and job descriptions last for the session only.
 
----
+## Repository structure
 
-## Quick Start (Local Development)
-
-```bash
-# 1. Create virtual environment & install dependencies
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-
-# 2. Configure secrets (optional for Live Gemini; app displays saved LIVE results without calls)
-cp .streamlit/secrets.toml.example .streamlit/secrets.toml
-# Or copy .env.example to .env and add your GEMINI_API_KEY
-
-# 3. Launch the 5-page Streamlit App
-.venv/bin/streamlit run 04_src/app.py
+```
+01_design/     Problem canvas, workflow diagram, justification
+02_prompts/    Prompt library, templates, JSON schemas, version history
+03_data/       Fictional resumes, gap variants, swapped copies, job descriptions
+04_src/        Application and pipeline code
+05_results/    Measured results, audit table, reliability runs, bias tests
+06_analysis/   Tool comparison, Responsible AI review, improvement and productivity logs
+07_report/     Final report (PDF) and AI-use disclosure
 ```
 
+## AI tools used
+
+Google Gemini (screening and generation), Antigravity (code development). NotebookLM was not used (comparison pending). Full details in [07_report/ai_use_disclosure.md](07_report/ai_use_disclosure.md).
+
 ---
-
-## Folder Structure
-
-- `01_design/` — `problem_canvas.md`, `workflow.mmd`, `workflow.png`, `justification.md`
-- `02_prompts/` — `prompt_library.md`, `version_history.md`, `templates/*.txt`, `schemas/*.json`
-- `03_data/` — `resumes/`, `gap_variants/`, `swapped/`, `job_descriptions/`, `ground_truth.json`
-- `04_src/` — `app.py`, `app_pages/`, `ui/`, `llm_client.py`, `validators.py`, `chain.py`, `bias_test.py`, `reliability.py`, `evaluate.py`
-- `05_results/` — `extraction_results.csv/.xlsx`, `bias_test_table.xlsx`, `audit_table.xlsx`, `reliability_10run.csv`, `gap_control_check.csv`, `hallucination_log.md`, `fairness_summary.md`, `charts/`, `iterations/`
-- `06_analysis/` — `tool_comparison.md`, `responsible_ai_review.md`, `productivity_log.md`, `improvement_log.md`, `reflection.md`, `notebooklm_pack/`
-- `07_report/` — `report.md`, `report.pdf`, `ai_use_disclosure.md`
+*All data is fictional. No real personal information is used.*
