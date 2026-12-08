@@ -80,9 +80,5 @@ Without an API key, the app still opens and shows the saved real results. Gemini
 07_report/     Final report (PDF) and AI-use disclosure
 ```
 
-## AI tools used
-
-Google Gemini (screening and generation), Antigravity (code development). NotebookLM was not used (comparison pending). Full details in [07_report/ai_use_disclosure.md](07_report/ai_use_disclosure.md).
-
 ---
 *All data is fictional. No real personal information is used.*
