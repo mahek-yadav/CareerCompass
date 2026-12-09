@@ -2,7 +2,7 @@
 
 **AI-powered resume screening, job description generation and bias testing for recruitment**
 
-
+🔗 **Live app:** https://careercompass-dmfija9mtvb3ugtt9gplqv.streamlit.app/
 ---
 
 ## About
