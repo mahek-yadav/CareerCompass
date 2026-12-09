@@ -44,11 +44,6 @@ All figures come from live `gemini-3.5-flash-lite` runs. Raw files are in `05_re
 
 **Complete:** 5-page app, Gemini integration, fictional dataset, three bias experiments, automated audit, reliability runs, prompt library, improvement log, Responsible AI review, report.
 
-**Not yet performed** (marked pending in the files, never filled with invented values):
-- NotebookLM side of the tool comparison
-- Manual stopwatch baseline for the productivity comparison
-- Human review of 18 flagged audit rows
-
 ## Run locally
 
 ```bash
